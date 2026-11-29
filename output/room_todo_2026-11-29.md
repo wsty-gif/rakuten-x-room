@@ -56,3 +56,29 @@
 - **クリスマスで買うもの**: 18金 リング k18 k10 / 痛くない イヤリング ピアス / お歳暮 ギフト 黒毛和牛 すき焼き肉 / クリスマスツリー 150cm 180cm
 - **子育て世帯のママ・パパのリピート候補**: 18金 リング k18 k10 / 痛くない イヤリング ピアス / お歳暮 ギフト 黒毛和牛 すき焼き肉 / クリスマスツリー 150cm 180cm
 
+## 20:15 寒さ対策・冬支度（開催中） × 40代男性（家族・晩酌・車）
+
+1. **特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW**
+   - 価格: 3,850円 / ★4.52（5,487件） / 料率 3.0% / P5倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qn4oo.72d3y9b3.g00qn4oo.72d3zec9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fri-gslw0005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamayuu%2Fi%2F10019814%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 家族みんなで使える定番。両開きだからコンパクトにフタを全開することができます。抗菌・防汚加工がされているのでキッチンでのご使用も安心。レビュー5,487件で★4.52。ポイント5倍で実質3,657円、送料無料。
+
+2. **収納ケース 引き出し プラスチック 日本製 おしゃれ【プラストベーシック】 幅17cm 幅34cm 幅51cm 奥行45**
+   - 価格: 1,100円 / ★4.41（3,259件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00r1hlo.72d3y414.g00r1hlo.72d3z43c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivewell%2Fst_ptb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivewell%2Fi%2F10002778%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 家族みんなで使える定番。レビュー3,259件で★4.41。1,100円。
+
+3. **【正午~10%引クーポン】 楽天1位 ワンランク上の 高反発 Goo3D (R)《グッスリード》 マットレス 三つ折り **
+   - 価格: 5,999円 / ★4.53（999件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ppglo.72d3y3f0.g00ppglo.72d3z552/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F43300155%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10056893%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 家族みんなで使える定番。まだまだあります。Goo3D(R)《グッスリード》高。楽天ランキング1位、レビュー999件で★4.53。10%OFF。
+
+4. **【月末5％クーポン配布中】ラグ ラグマット 【厚手 低反発/薄手 洗える】厚みを選べる メレンゲタッチ【2畳/3畳/正方**
+   - 価格: 3,990円 / ★4.5（191件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00quvco.72d3y4b7.g00quvco.72d3z547/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshikimono%2F24062065x%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshikimono%2Fi%2F10015726%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 週末のお楽しみ用に。厚みを選べるから用途に応じて満足度アップ。レビュー191件で★4.5。3,990円。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **40代男性のリピート候補**: 特典付 分別ごみ箱 SOLOW ゴミ箱45l / 収納ケース 引き出し プラスチック 日本製 / 楽天1位 ワンランク上の 高反発 Goo3D / ラグ ラグマット 厚みを選べる
+
