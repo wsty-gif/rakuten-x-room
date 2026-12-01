@@ -1,85 +1,31 @@
-# 楽天ROOMに追加する商品（2026-12-01）
+# 楽天ROOMに追加する商品（2026-12-02）
 
 手順: 商品URLを開く → 共有 → 「ROOMに投稿」 → コメントを貼って投稿。
 夜の分は20時までに入れておくと、購買ピーク（21〜24時）に乗ります。
 
-## 07:01 クリスマス（23日後） × 30代男性（健康・効率化・家電）
+## 07:01 寒さ対策・冬支度（開催中） × 30代女性（暮らし・時短・コスパ）
 
-1. **【楽天★1位受賞】 ブレスレット レディース ギフト 妻 プレゼント 彼女 母の日　金属アレルギー 誕生日 母 娘 30**
-   - 価格: 14,800円 / ★4.7（116件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00sit1o.72d3y1fa.g00sit1o.72d3za79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffromparis%2Fb001-s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffromparis%2Fi%2F10000028%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。時短になる系。ブレスレットレディースギフト妻プレゼント彼女金属アレルギー誕生日。レビュー116件で★4.7。14,800円。
+1. **ハンガーラック 頑丈 大容量 収納付き 洋服 収納 衣類収納 ワードローブ スチールラック ハンガー コート掛け 棚付き**
+   - 価格: 5,980円 / ★4.65（3,089件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rfnao.72d3y8e6.g00rfnao.72d3zc4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-rack%2Fel25-90183%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-rack%2Fi%2F10003762%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 忙しい平日の味方。衣類収納に最適なスチールラックのハンガーラックは、ハンガーポール部分の取り外しも可能。ネジや工具など不要で、簡単に引っ掛けるだけで取り付けできます。レビュー3,089件で★4.65。5,980円。
 
-2. **【大好評につき、次回入荷待ち！！次回再入荷12月1日00時】 400円オフクーポンが使える！お菓子 ギフト【送料無料 楽**
-   - 価格: 3,240円 / ★4.74（34件） / 料率 4.0% / P10倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tq9ao.72d3yb8f.g00tq9ao.72d3z5de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Fbb09204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsucreyshop%2Fi%2F10000540%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。時短になる系。大好評につき、再入荷待ちです。袋を開けた瞬間から、バターの豊かな香りがふわりと広がります。レビュー34件で★4.74。ポイント10倍で実質2,916円、送料無料。
+2. **75%OFF【11/30 10時〜24H限定：11,990円→2,990円！】ルームウェア 部屋着 セットアップ リブモ**
+   - 価格: 2,990円 / ★4.26（323件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.72d3y742.g00q8qjo.72d3zf92/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fst2309-3806%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10036282%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 毎日の家事がちょっとラクになるやつ。毎日の部屋着にはもちろん、お泊まりや冬のギフトにもおすすめです。全身をやさしく包みながら、寒い季節のおうち時間を快適に過ごせる一着です。レビュー323件で★4.26。75%OFF。
 
-3. **【12/1 23:59まで20%OFFクーポン&P10倍】 1000円ポッキリ ネックレス ショートネックレス レディー**
-   - 価格: 1,000円 / ★4.52（262件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fmw-mkn-12518%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvox%2Fi%2F10021633%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。大切な方へ贈るお祝いやプレゼントに最適なギフト対応を承ります。単体でも重ね付けでも使えるのでデイリーはもちろん、フォーマルシーンにもおすすめです。レビュー262件で★4.52。20%OFF（12/123:59まで）、送料無料。
+3. **ブレンド お試し よりどり5本セット (各5ml) エッセンシャルオイル 精油 アロマオイル 【送料無料】 全20種 メ**
+   - 価格: 1,760円 / ★4.67（2,936件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pxdwo.72d3yf5a.g00pxdwo.72d3z2bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finscent%2F682625%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finscent%2Fi%2F10002563%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 毎日の家事がちょっとラクになるやつ。レビュー2,936件で★4.67。送料無料。
 
-4. **【スーパーSALE限定★エントリーでP10倍】メール便送料無料キッズ エプロン 三角巾2点セット100-140cm 綿1**
-   - 価格: 1,880円 / ★4.55（2,489件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tc76o.72d3y488.g00tc76o.72d3zf13/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkids0617%2Fapron-kids%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkids0617%2Fi%2F10000166%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。自立心を養う、ひとりで着られるエプロンです・ギフトやプレゼントにも最適です。腰紐、首紐部分ゴムになっていて着やすく動きやすい。レビュー2,489件で★4.55。送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: ブレスレット レディース ギフト プレゼント / ギフト バターバトラー 詰め合わせ 個包装 / ネックレス ショートネックレス レディース / エプロン 三角巾2点セット100-140cm
-- **30代男性のリピート候補**: ブレスレット レディース ギフト プレゼント / ギフト バターバトラー 詰め合わせ 個包装 / ネックレス ショートネックレス レディース / エプロン 三角巾2点セット100-140cm
-
-## 12:01 寒さ対策・冬支度（開催中） × 20代女性（自分磨き・プチプラ・映え）
-
-1. **[P10倍／12月3日まで] [当日出荷] 割れないミラー 全身鏡 割れない鏡 超軽量 フレーム付き つなぎ目なし ミラ**
-   - 価格: 2,890円 / ★4.57（187件） / 料率 3.0% / P10倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.72d3y802.g00qqpqo.72d3z677/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Frgk01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2Fi%2F10009060%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: SNSで見かけて気になってたやつ。レビュー187件で★4.57。3日まで、ポイント10倍で実質2,601円。
-
-2. **[12月1日]15%OFFクーポン ラグ カーペット 洗える おしゃれ ラグマット 1畳 1.5畳 2畳 3畳 ヴィンテ**
-   - 価格: 1,000円 / ★4.58（306件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.72d3y88d.g00u9h5o.72d3z15e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fzyy001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2Fi%2F10000323%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 自分へのご褒美にちょうどいい価格。年齢は幅広く、10代20代30代40。レビュー306件で★4.58。15%OFF。
-
-3. **【P5倍×1200円クーポン】 ナイトブラ ノンワイヤー ブラジャー 昼夜兼用 ブラ 美胸 脇高 大きいサイズ 小胸 脇**
-   - 価格: 2,990円 / ★4.48（74,617件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rqlzo.72d3y57d.g00rqlzo.72d3z1ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbambi-water%2Fstylenightbra%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbambi-water%2Fi%2F10000063%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 自分へのご褒美にちょうどいい価格。2.前傾姿勢のまま脇の部分を持ち、背肉、脇肉をカップに入れ込みます。3.体を起こしてバストを引き上げ、あふれたお肉を脇からカップに寄せます。レビュー74,617件で★4.48。2,990円。
-
-4. **[クーポンで10%OFF] [高評価4.61点] ベッド すのこ パレットベッド お掃除ロボット対応 天然木 すのこベッ**
-   - 価格: 7,999円 / ★4.6（298件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.72d3y802.g00qqpqo.72d3z677/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Fzd008%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2Fi%2F10008808%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: SNSで見かけて気になってたやつ。工具いらずの簡単組み立て面倒な組立作業が少ない簡単組み立て。ワンタッチで連結可能です。レビュー298件で★4.6。10%OFF。
+4. **＼スーパーSALE50%OFF／ 次亜塩素酸水 安全 キエルキン 2L 詰め替え用 200ppm 次亜塩素酸 加湿器 除**
+   - 価格: 1,490円 / ★4.86（4,684件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00saago.72d3y2a1.g00saago.72d3z5b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkierukin-shizuoka%2Fnoro-infuru-jia-kierukin-1-3bai%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkierukin-shizuoka%2Fi%2F10000008%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 買い置きしておくと安心なもの。レビュー4,684件で★4.86。50%OFF。
 
 ### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
 
-- **20代女性のリピート候補**: 割れないミラー 全身鏡 割れない鏡 超軽量 / ラグ カーペット 洗える おしゃれ / ナイトブラ ノンワイヤー ブラジャー / ベッド すのこ パレットベッド
-
-## 20:16 クリスマス（23日後） × 子育て世帯のママ・パパ
-
-1. **【12月1日より発売開始】ポルバン アドバンス ヒップシート 【リニューアル】【ママリ口コミ大賞受賞】 POLBAN A**
-   - 価格: 14,300円 / ★4.66（5,740件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rrh3o.72d3ybb1.g00rrh3o.72d3z9fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluckybabygoods%2Fp7293%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluckybabygoods%2Fi%2F10000606%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。まとめ買いしておくと楽になるもの。荷物を収納できるポケット付き本体には収納ポケットを搭載。サッと装着してお子さまをヒップシートに乗せるだけの抱っこひもです。レビュー5,740件で★4.66。14,300円。
-
-2. **正規品 はずれにくい ロック式 ピアスキャッチ　色が選べるカラー版 クリスメラキャッチ 【ペア】 24金やプラチナでのコ**
-   - 価格: 3,720円 / ★4.57（3,599件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qb8mo.72d3y338.g00qb8mo.72d3z492/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecollier%2F10000199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecollier%2Fi%2F10000216%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。レビュー3,599件で★4.57。送料無料。
-
-3. **【30日限定ポイント最大21倍】【即納・楽天1位】ジュエリーボックス 子供 女の子 プレゼント 3歳 4歳 5歳 6歳 **
-   - 価格: 5,690円 / ★4.49（102件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00t6hdo.72d3ydf6.g00t6hdo.72d3zbda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangecoco%2Fan-it-173%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangecoco%2Fi%2F10000997%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。入園入学卒園卒業式以外にも写真撮影や誕生日パーティーなどでお使いいただけます。楽天ランキング1位、レビュー102件で★4.49。5,690円。
-
-4. **デジタル時計 おしゃれ 電波時計 置き時計 小さい デジタル 置時計 北欧 見やすい 文字 大きい 温度計 壁掛け 掛け**
-   - 価格: 2,230円 / ★4.3（1,553件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tom4o.72d3yb5c.g00tom4o.72d3zc38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgolwis%2Fclock0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgolwis%2Fi%2F10000153%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。よくあるご質問・Q.付属のボタン電池で電源が入らない。→付属のボタン電池は設定を記憶するための電池です。レビュー1,553件で★4.3。送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: ポルバン アドバンス ヒップシート / 正規品 はずれにくい ロック式 / ジュエリーボックス 子供 女の子 プレゼント / デジタル時計 おしゃれ 電波時計 置き時計
-- **子育て世帯のママ・パパのリピート候補**: ポルバン アドバンス ヒップシート / 正規品 はずれにくい ロック式 / ジュエリーボックス 子供 女の子 プレゼント / デジタル時計 おしゃれ 電波時計 置き時計
+- **30代女性のリピート候補**: ハンガーラック 頑丈 大容量 収納付き 洋服 / ルームウェア 部屋着 セットアップ / ブレンド お試し よりどり5本セット / 次亜塩素酸水 安全 キエルキン 2L
 
