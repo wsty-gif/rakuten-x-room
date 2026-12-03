@@ -1,85 +1,31 @@
-# 楽天ROOMに追加する商品（2026-12-03）
+# 楽天ROOMに追加する商品（2026-12-04）
 
 手順: 商品URLを開く → 共有 → 「ROOMに投稿」 → コメントを貼って投稿。
 夜の分は20時までに入れておくと、購買ピーク（21〜24時）に乗ります。
 
-## 07:01 クリスマス（21日後） × 子育て世帯のママ・パパ
+## 07:01 寒さ対策・冬支度（開催中） × 20代男性（ガジェット・一人暮らし）
 
-1. **【永年保証キャンペーン×返品無料】パール ネックレス 冠婚葬祭 卒業式 入学式 成人式 フォーマル 葬儀 カジュアル 葬**
-   - 価格: 5,480円 / ★4.59（3,094件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rujbo.72d3y381.g00rujbo.72d3ze7a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakuya%2Fart-set-842%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakuya%2Fi%2F10000002%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。8mmは冠婚葬祭の定番サイズ。母の日・誕生日・クリスマス・還暦・成人祝い・就職祝いのギフトにも。レビュー3,094件で★4.59。5,480円。
+1. **【12/4スタートクーポン】NASA宇宙服にも使用素材 毛布 シングル 厚手 セミダブル 洗える 気持ちいい 北欧 冬 **
+   - 価格: 6,480円 / ★4.65（1,064件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pksvo.72d3ybb0.g00pksvo.72d3zb62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangers%2F152710%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangers%2Fi%2F10063586%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: コスパで選ぶならこれ。これ1枚で冬を越せるくらいの暖かさ。レビュー1,064件で★4.65。送料無料。
 
-2. **イヤーカフ 耳つぼジュエリー [ リュクス Tubomiイヤーカフ ] 耳つぼ イヤーカフ 首こり 肩こり 目の疲れ 疲**
-   - 価格: 4,378円 / ★4.35（75件） / 料率 4.0% / P15倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pycxo.72d3yb7a.g00pycxo.72d3z3c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh-rescue%2Fe_lux1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fh-rescue%2Fi%2F10006559%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。誰にも気付かれずにコリ対策。レビュー75件で★4.35。ポイント15倍で実質3,721円。
+2. **【楽天限定福袋特集】コーデセット レディース メンズ コーディネートセット 2026 カットソー 半袖 長袖 シャツ ブ**
+   - 価格: 4,980円 / ★4.93（30件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qcb4o.72d3ya86.g00qcb4o.72d3zca9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharewalker%2F19vq001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharewalker%2Fi%2F10033782%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: レビューを見て買う人が多いやつ。対象アイテムからお好きな商品を選べる、今だけのお得な豪華3点セットです。あなたはどんなアイテムを選ぶ。レビュー30件で★4.93。送料無料。
 
-3. **ピアス 3色 揺れる U ストーン 可愛い ピアス レディース ピアス ニッケルフリー アクセサリー 金属アレルギー 対**
-   - 価格: 3,300円 / ★4.59（56件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rvy5o.72d3y16d.g00rvy5o.72d3zdec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiki-oshareya%2Fgu075%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkiki-oshareya%2Fi%2F10000415%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。レビュー56件で★4.59。3,300円。
+3. **日時指定OK 組み立て簡単 脚付きマットレス シングル/セミダブル/ダブル/セミシングルショート ボンネルコイル/ポケッ**
+   - 価格: 10,999円 / ★4.4（890件） / 料率 3.0% / P10倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pui9o.72d3y639.g00pui9o.72d3zc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fq2z87%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10006869%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 一人暮らしの部屋に1つあると便利。従来のものは、脚高17cm_ナチュラルです。(環境により時間が前後します。レビュー890件で★4.4。ポイント10倍で実質9,899円、送料無料。
 
-4. **≪ 汗・水に強い》 ◣ つけっぱなし ok ◥【7冠1位 評価4.76点】 フープピアス 金属アレルギー ピアス 小さめ**
-   - 価格: 1,000円 / ★4.75（3,256件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s83do.72d3y082.g00s83do.72d3zedc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthreenine%2Fspu018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthreenine%2Fi%2F10000375%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。シンプルで長く使いやすいフープピアスです。細めのピアスに慣れている方にも取り入れやすく、初めてのボディピアスにもおすすめです。レビュー3,256件で★4.75。送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: パール ネックレス 冠婚葬祭 卒業式 入学式 / イヤーカフ 耳つぼジュエリー 耳つぼ / ピアス 3色 揺れる ストーン 可愛い / 汗・水に強い》 つけっぱなし ok
-- **子育て世帯のママ・パパのリピート候補**: パール ネックレス 冠婚葬祭 卒業式 入学式 / イヤーカフ 耳つぼジュエリー 耳つぼ / ピアス 3色 揺れる ストーン 可愛い / 汗・水に強い》 つけっぱなし ok
-
-## 12:01 寒さ対策・冬支度（開催中） × 30代男性（健康・効率化・家電）
-
-1. **【10％OFFクーポン♪~3日14時】超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス**
-   - 価格: 8,880円 / ★4.31（4,955件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.72d3yb92.g00pr3yo.72d3zea7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F577042%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10006208%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: スペック比較して残ったやつ。シンプルなデザインで家中どこでも大活躍する、木天板付きのチェストです。2025年9月9日リニューアルしました。レビュー4,955件で★4.31。10%OFF。
-
-2. **【12/4スタートクーポン】極厚タイプも！スリーパー 冬 キッズ 赤ちゃん ベビー 新生児 冬用 出産祝い 女の子 男の**
-   - 価格: 2,970円 / ★4.7（2,747件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pksvo.72d3ybb0.g00pksvo.72d3zb62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangers%2F138630%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangers%2Fi%2F10048550%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 時短になる系。何度も布団をかけ直す必要がなくなる、ママも眠れるスリーパーです。レビュー2,747件で★4.7。送料無料。
-
-3. **コート シャギー ドルマンスリーブ アウター レディース シャギーアウター Vネック ノーカラー ドルマン プルオーバー**
-   - 価格: 8,999円 / ★4.37（164件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s53co.72d3ye62.g00s53co.72d3z098/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhhh-style%2Ff674%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhhh-style%2Fi%2F10029731%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 毎日使うものほど良い物を、の代表。襟元はすっきりとノーカラーVネックでシャープさもプラス。ミニマルなルックスで合わせるテイストを問わず幅広いシーンに活躍してくれます。レビュー164件で★4.37。8,999円。
-
-4. **[P10倍／12月3日まで] [1年保証] 加湿器 卓上加湿器 卓上 オフィスハイブリッド加湿器 おしゃれ ハイブリッド**
-   - 価格: 8,499円 / ★4.22（4,998件） / 料率 2.0% / P10倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.72d3y802.g00qqpqo.72d3z677/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Fhtjs-007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2Fi%2F10004459%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 毎日使うものほど良い物を、の代表。また、自動加湿調整機能を搭載しており、設定した湿度になるように自動で運転いたします。人の髪の毛よりも細かい10μmのミストを採用。レビュー4,998件で★4.22。3日まで、ポイント10倍で実質7,649円。
+4. **【今日が1番お得な日★更に15%クーポン】 ＼4万枚突破／ 羽毛布団のように 暖かい シングル ダブル セミダブル 冬 **
+   - 価格: 6,580円 / ★4.44（833件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s6vfo.72d3y8db.g00s6vfo.72d3z7a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkainomahou%2Fdownquilt90sdf-sl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkainomahou%2Fi%2F10000125%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: コスパで選ぶならこれ。レビュー833件で★4.44。6,580円。
 
 ### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
 
-- **30代男性のリピート候補**: 激アツ チェスト 全サイズ天板付き 4段 / 極厚タイプも！スリーパー キッズ 赤ちゃん / コート シャギー ドルマンスリーブ アウター / 加湿器 卓上加湿器 卓上
-
-## 20:16 クリスマス（21日後） × 20代女性（自分磨き・プチプラ・映え）
-
-1. **【スーパーセール終了までポイント2倍！】【TV・雑誌掲載多数】3Dペン フィラメント 5m巻 40個 =200m&レビュ**
-   - 価格: 7,280円 / ★4.62（1,983件） / 料率 3.0% / P2倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ufmvo.72d3y4bf.g00ufmvo.72d3zbb1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fworldstyle213%2F00000017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fworldstyle213%2Fi%2F10000029%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。プチプラで探してる人に。《ギフトに最適強化箱》・・・輸送にも強くてプレゼントにも最適な箱をご用意しました。《立体イラストサンプル集》・・・簡単に立体作品がつくれちゃう。レビュー1,983件で★4.62。ポイント2倍で実質7,134円。
-
-2. **【10％OFFクーポン♪~3日14時】組み立て簡単ラック【enet限定モデル登場】スチールラック 幅36 幅56 幅60**
-   - 価格: 6,480円 / ★4.53（243件） / 料率 3.0% / P10倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.72d3yb92.g00pr3yo.72d3zea7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F108232%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10115639%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。SNSで見かけて気になってたやつ。工具不要で組立簡単家具の組立が苦手な方でも嬉しい簡単組立。キッチンやランドリーでの収納にも最適。レビュー243件で★4.53。10%OFF、ポイント10倍で実質5,832円。
-
-3. **【楽天ランキング1位獲得】3Dペン 子供用 3Dアートペン キッズ 知育玩具 立体 お絵かき 安全 プレゼント 誕生日 **
-   - 価格: 4,880円 / ★4.6（53件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tsiro.72d3y126.g00tsiro.72d3za1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-lively%2F3dpen-06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-lively%2Fi%2F10000243%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。プチプラで探してる人に。はじめてでもカンタン。はじめてでも使いやすく、届いたその日から楽しめる3Dペンセットです。楽天ランキング1位、レビュー53件で★4.6。送料無料。
-
-4. **【半額セール】一粒 ネックレス 彼女 女性 妻 誕生日 クリスマス プレゼント 女友達 ギフト ペンダントトップ 金属ア**
-   - 価格: 5,500円 / ★4.74（1,400件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rfwgo.72d3y5d6.g00rfwgo.72d3zd60/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclementiadecor%2Fn0066%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fclementiadecor%2Fi%2F10000459%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。自分へのご褒美にちょうどいい価格。楽天ランキング1位、レビュー1,400件で★4.74。半額。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: 3Dペン フィラメント 5m巻 40個 / 組み立て簡単ラック スチールラック 幅36 / 3Dペン 子供用 3Dアートペン キッズ / 一粒 ネックレス 彼女 女性 誕生日
-- **20代女性のリピート候補**: 3Dペン フィラメント 5m巻 40個 / 組み立て簡単ラック スチールラック 幅36 / 3Dペン 子供用 3Dアートペン キッズ / 一粒 ネックレス 彼女 女性 誕生日
+- **20代男性のリピート候補**: NASA宇宙服にも使用素材 毛布 シングル / コーデセット レディース メンズ / 日時指定OK 組み立て簡単 脚付きマットレス / 4万枚突破 羽毛布団のように 暖かい
 
