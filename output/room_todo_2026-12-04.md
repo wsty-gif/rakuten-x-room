@@ -56,3 +56,29 @@
 - **クリスマスで買うもの**: ビオチン サプリ セサミン biotin / リボン ネックレス レディース / ピアッサー 18G 瞬間ピアッサー 痛くない / 10時スタート 痛くない イヤリング ピアス
 - **30代男性のリピート候補**: ビオチン サプリ セサミン biotin / リボン ネックレス レディース / ピアッサー 18G 瞬間ピアッサー 痛くない / 10時スタート 痛くない イヤリング ピアス
 
+## 20:16 寒さ対策・冬支度（開催中） × 20代女性（自分磨き・プチプラ・映え）
+
+1. **【クーポン利用で20%off〜】【楽天総合ランキング1位獲得】コニースタイ 送料無料 スタイ 可愛い 360 ローリング**
+   - 価格: 4,550円 / ★4.8（2,565件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tlamo.72d3y0fb.g00tlamo.72d3zc14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonnybaby%2Fkonny-baby-bib%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonnybaby%2Fi%2F10000037%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。乾燥機を使用すると製品が縮む恐れがありますので、自然乾燥をおすすめします。楽天ランキング1位、レビュー2,565件で★4.8。20%OFF、送料無料。
+
+2. **【40%OFF★12/4 19:59迄】 最大1年保証 送料無料★楽天1位防災 ライト デスクライト LED 充電式 コ**
+   - 価格: 3,480円 / ★4.42（4,477件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s0p3o.72d3yc97.g00s0p3o.72d3z6fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fy0662%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-risecreation%2Fi%2F10004386%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。ヘッド部分が自由自在に動かせるので、光の向きを調整してお子さまの目にも優しく安心。災害時や停電時にも安心な充電式で、給電タイプコンセントにつなぐだけのシンプル設計。楽天ランキング1位、レビュー4,477件で★4.42。40%OFF（12/419:59まで）、送料無料。
+
+3. **【3点15%OFFクーポン★全商品対象！】ブラトップ キャミソール カップ付きキャミソール 長袖 オールインワンブラトッ**
+   - 価格: 1,990円 / ★4.28（1,242件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rzxto.72d3y48e.g00rzxto.72d3ze8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fradianne%2Fbx00006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fradianne%2Fi%2F10000814%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 自分へのご褒美にちょうどいい価格。以下の商品も取り扱っております。楽ちん快適、気持ち良いサポート感で垂れない、ずれ。レビュー1,242件で★4.28。15%OFF。
+
+4. **【スーパーセール半額クーポンで2490円！】 [圧倒的No.1] スカート ロング ロングスカート チュールスカート ボ**
+   - 価格: 4,980円 / ★4.47（1,040件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rewvo.72d3ya7c.g00rewvo.72d3z74a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcloverdepot%2Fd2700019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcloverdepot%2Fi%2F10003584%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。レビュー1,040件で★4.47。半額。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **20代女性のリピート候補**: コニースタイ スタイ 可愛い 360 / 最大1年保証 楽天1位防災 ライト / ブラトップ キャミソール / スカート ロング ロングスカート
+
