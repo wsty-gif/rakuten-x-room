@@ -1782,6 +1782,13 @@
     "theme": "寒さ対策・冬支度（開催中） × 子育て世帯のママ・パパ",
     "persona": "mama",
     "event_type": "season"
+   },
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
    }
   ],
   "item_code": "babycresco:10000583",
@@ -1797,8 +1804,8 @@
   "point_rate": 1,
   "catchcopy": "アロベビー|ALOBABY 待望の大容量サイズが登場！ミルクローション 新生児から使える国産無添加ベビーローション 高保湿乳液で乾燥肌にもおすすめ",
   "genre_id": "205205",
-  "score": 15.79,
-  "last_seen": "2026-12-05T20:15:59",
+  "score": 15.59,
+  "last_seen": "2026-12-06T07:01:10",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/babycresco/cabinet/alobaby/milklotion/milklotionbig/imgrc0154133901.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/babycresco/cabinet/alobaby/milklotion/milklotion_3kan.jpg?_ex=600x600",
@@ -31588,29 +31595,36 @@
     "theme": "今売れている物 × 子育て世帯のママ・パパ",
     "persona": "mama",
     "event_type": "baseline"
+   },
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
    }
   ],
   "item_code": "justrich:10001505",
-  "name": "【辻ちゃんネル紹介記念★P5倍】 モルビー 三輪車 手押し棒付き 折りたたみ 三輪車 1歳 2歳 3歳 赤ちゃん 手押し かじとり キックバイク 10段階変形 10in1 5点式ハーネス UVカット サンシェード 軽量 おしゃれ 室内OK 子供 0歳～6歳まで MORBY",
-  "price": 17980,
+  "name": "【3,000円OFF★17,980円→14,980円】 モルビー 三輪車 手押し棒付き 折りたたみ 三輪車 1歳 2歳 3歳 プレゼント 誕生日 赤ちゃん 手押し かじとり キックバイク 10段階変形 10in1 5点式ハーネス ロック付 バースデー 軽量 おしゃれ 子供 0歳～6歳まで MORBY",
+  "price": 14980,
   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00trwwo.72d3y77c.g00trwwo.72d3zf35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjustrich%2Fmorby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjustrich%2Fi%2F10001505%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00trwwo.72d3y77c.g00trwwo.72d3zf35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjustrich%2Fmorby%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
-  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/imgrc0152715778.jpg?_ex=600x600",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/morby_top_3000f_ss.jpg?_ex=600x600",
   "shop_name": "Colulu - コルル",
-  "review_count": 310,
-  "review_average": 4.46,
+  "review_count": 352,
+  "review_average": 4.44,
   "affiliate_rate": 3.0,
-  "point_rate": 5,
-  "catchcopy": "colulu公式 1年保証 全国どこでも送料無料 ラッピング不可",
+  "point_rate": 1,
+  "catchcopy": "colulu公式 1年保証 ギフト対応可 全国どこでも送料無料",
   "genre_id": "101201",
-  "score": 15.17,
-  "last_seen": "2026-10-22T20:34:18",
+  "score": 13.99,
+  "last_seen": "2026-12-06T07:01:10",
   "image_urls": [
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/imgrc0152715778.jpg?_ex=600x600",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/imgrc0149759072.jpg?_ex=600x600",
-   "https://thumbnail.image.rakuten.co.jp/@0_gold/justrich/photo/morby/yoko_kaiten_260911_2.gif?_ex=600x600"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/morby_top_3000f_ss.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/y01_morby_260924.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10555042/12419713/ylp_morby-78.jpg?_ex=600x600"
   ],
-  "caption": "商品情報 商品詳細 colulu MORBY モルビー 三輪車 10通りに変身！0歳から6歳まで使える三輪車 「変わること」を前提にデザインされた三輪車。 親子の外出が、もっと自由で、もっと楽しくなる。 【point1 10段変身という思想】 子どもの\"気分\"も、\"成長のスピード\"も、日によってちがう。 多機能を詰め込むためではなく、\"自由\"を守るために変わる。 【point2 安心して押せる操作性】 しっかりハンドルが効くから、行きたい方向にちゃんと進める。 【point3 感性で選ばれるデザイン】 インテリアのように穏やかに寄り添うフォルムと色。 家でも外でも、自然体のままに使えるデザインです。 【point4 6ヶ月〜6歳まで、ずっと寄り添う】 「成長に合わせて“変える”」ではなく、「成長を”一緒に過ごす”」。 長く使うからこそ感じられる”思い出の積み重ね”が、 morbyの価値そのものです。 【point5 簡単にモードチェンジ】 初めてでも安心！ 【主な仕様】 ・カラー ベージュ、グレー、ホワイト、ブラック ・サイズ 手押し三輪車(サンシェード付き)：高さ95cm×幅47cm×奥行85cm キックバイクモード：高さ57cm×奥行70cm ・本体重量 約7.2kg ・耐荷重 25kg ・対象年齢 6ヶ月〜6歳頃まで 【保証期間】 購入日から1年間 30日間返品対応 注意 1.安全のため、三輪車モードでご使用の際は、転倒防止の為、必ず後輪を最も後方(後輪寄り)の位置に固定してからご使用ください。 ※後輪位置を固定するロックボタンは、安全面を考えて少し硬めに作られております。調整の際は、必ず大人が作業をし、手を挟まないよう十分お気をつけください。 2.大人の監督必須 本製品使用時は必ず保護者の方が付いてください。事故や転倒の恐れがあります。 3.公道禁止 公道・車道・坂"
+  "caption": "メーカー希望小売価格はメーカーサイトに基づいて掲載しています 商品情報 商品詳細 colulu MORBY モルビー 三輪車 10通りに変身！0歳から6歳まで使える三輪車 「変わること」を前提にデザインされた三輪車。 親子の外出が、もっと自由で、もっと楽しくなる。 【point1 10段変身という思想】 子どもの\"気分\"も、\"成長のスピード\"も、日によってちがう。 多機能を詰め込むためではなく、\"自由\"を守るために変わる。 【point2 安心して押せる操作性】 しっかりハンドルが効くから、行きたい方向にちゃんと進める。 【point3 感性で選ばれるデザイン】 インテリアのように穏やかに寄り添うフォルムと色。 家でも外でも、自然体のままに使えるデザインです。 【point4 6ヶ月〜6歳まで、ずっと寄り添う】 「成長に合わせて“変える”」ではなく、「成長を”一緒に過ごす”」。 長く使うからこそ感じられる”思い出の積み重ね”が、 morbyの価値そのものです。 【point5 簡単にモードチェンジ】 初めてでも安心！ 【主な仕様】 ・カラー ベージュ、グレー、ホワイト、ブラック ・サイズ 手押し三輪車(サンシェード付き)：高さ95cm×幅47cm×奥行85cm キックバイクモード：高さ57cm×奥行70cm ・本体重量 約7.2kg ・耐荷重 25kg ・対象年齢 6ヶ月〜6歳頃まで 【保証期間】 購入日から1年間 30日間返品対応 【レビュー投稿について】 商品レビューのご投稿で、保証期間を1年間延長。 レビューをご投稿いただくと自動で延長となりますので、ご連絡は不要です。 ※商品到着後、2週間以内にご投稿いただいたレビューが対象です。 注意 1.安全のため、三輪車モードでご使用の際は、転倒防止の為、必ず後輪を最も後方(後輪寄り)の位置に固定してからご使用ください。 ※後"
  },
  "t-interior:10000211": {
   "first_seen": "2026-10-23T07:01:50",
@@ -50663,25 +50677,32 @@
     "theme": "クリスマス（26日後） × 子育て世帯のママ・パパ",
     "persona": "mama",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
    }
   ],
   "item_code": "kitwell-official:10000012",
-  "name": "【楽天1位★あんしん保証】【 グッド・トイ 受賞 】 Kitwell 公式ストア キットウェル 正規品 マグビルド カラーズ 130ピース インテリア 知育玩具 マグネットブロック 誕生日 男の子 女の子 3歳 4歳 5歳 6歳 プレゼント 小学生 クリスマス",
+  "name": "【28H限定！最大28％OFF相当PB】【楽天1位★あんしん保証】【 グッド・トイ 受賞 】 Kitwell 公式ストア キットウェル 正規品 マグビルド カラーズ 130ピース インテリア 知育玩具 マグネットブロック 誕生日 男の子 女の子 3歳 4歳 5歳 プレゼント 小学生 クリスマス",
   "price": 13299,
   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tqlgo.72d3ya7f.g00tqlgo.72d3zfa7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitwell-official%2Fmbyq-p-c-130-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitwell-official%2Fi%2F10000012%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tqlgo.72d3ya7f.g00tqlgo.72d3zfa7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitwell-official%2Fmbyq-p-c-130-1%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
-  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/magbuild/09355160/compass1763630991.jpg?_ex=600x600",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/design/rakuten_deal/deal130.jpg?_ex=600x600",
   "shop_name": "知育の専門店 Kitwellキットウェル",
-  "review_count": 232,
+  "review_count": 234,
   "review_average": 4.66,
   "affiliate_rate": 3.0,
   "point_rate": 1,
   "catchcopy": "【ランキング1位！】を獲得した知育ブロック玩具に新しいラインナップが登場！遊びながら13色の豊富なカラーで色彩感覚が養える！ 大容量 自由自在 教育 思考力 磁石 おもちゃ",
   "genre_id": "201606",
-  "score": 13.78,
-  "last_seen": "2026-11-28T07:01:14",
+  "score": 14.59,
+  "last_seen": "2026-12-06T07:01:10",
   "image_urls": [
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/magbuild/09355160/compass1763630991.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/design/rakuten_deal/deal130.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/magbuild/09355160/compass1764082611.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kitwell-official/cabinet/magbuild/09355160/compass1763632030.jpg?_ex=600x600"
   ],
@@ -59166,6 +59187,13 @@
     "theme": "寒さ対策・冬支度（開催中） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "season"
+   },
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
    }
   ],
   "item_code": "exception5251:10000636",
@@ -59175,14 +59203,14 @@
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaejo.72d3y267.g00uaejo.72d3z378/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Fex-t01004%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/imgrc0115798300.jpg?_ex=600x600",
   "shop_name": "EXCEPTION本店",
-  "review_count": 1125,
+  "review_count": 1127,
   "review_average": 4.45,
   "affiliate_rate": 3.0,
   "point_rate": 1,
   "catchcopy": "選べる3タイプ 三つ折り 高反発マットレス 折り畳み 硬め 敷布団 腰痛対策 通気性 高密度 寝具 3つ折り 敷き布団",
   "genre_id": "508183",
-  "score": 15.18,
-  "last_seen": "2026-12-04T20:16:14",
+  "score": 14.58,
+  "last_seen": "2026-12-06T07:01:10",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/imgrc0115798300.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/13017921/imgrc0115797920.jpg?_ex=600x600",
@@ -59698,6 +59726,13 @@
     "theme": "寒さ対策・冬支度（開催中） × 子育て世帯のママ・パパ",
     "persona": "mama",
     "event_type": "season"
+   },
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
    }
   ],
   "item_code": "dalba:10000424",
@@ -59713,13 +59748,246 @@
   "point_rate": 1,
   "catchcopy": "ダルバの人気商品でトータルケア☆豪華ギフト付♪ ヴィーガン スキンケア セット プレゼント 贈り物 ギフト 韓国 コスメ dalba",
   "genre_id": "567442",
-  "score": 13.8,
-  "last_seen": "2026-12-05T20:15:59",
+  "score": 16.3,
+  "last_seen": "2026-12-06T07:01:10",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_2504korcos/imgrc0129605378.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_2504korcos/14305507/imgrc0129611485.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_2504korcos/14305507/imgrc0129480222.jpg?_ex=600x600"
   ],
-  "caption": "商品名冬の濃密保湿セット メーカー（販売元）dalba 輸入者名本商品は個人輸入商品のため、購入者の方が輸入者となります。 商品詳細※各商品の詳細ページをご確認ください。 注意事項【注意事項】・当店でご購入された商品は、原則として、「個人輸入」としての取り扱いになり、韓国のインチョンからお客様のもとへ直送されます。＊送付先は必ず〈宛名、住所、連絡先〉すべて個人様の情報でのご注文をお願い致します。＊受取人及び送付先ご住所が会社名や法人名、団体名等の場合、個人輸入扱いとならず輸入通関の際に通関不可となります。該当の問題で商品が返送された場合は追加送料が発生し、お客様のご負担となります点予めご了承ください。・個人輸入される商品は、全てご注文者自身の「個人使用・個人消費（日本に居住する者に寄贈される物で、当該寄贈を受ける者の個人的な使用に供される場合を含みます。）」が前提となります。第三者への譲渡・転売が法令で禁止されるもの（医薬品、医薬部外品、化粧品等を含みますが、これに限られません。）もございますのでご注意下さい。・通関時に関税・輸入消費税が課税される可能性があります。・課税額はご注文時には確定しておらず、通関時に確定しますので、商品の受け取り時に着払いでお支払いください。詳細はこちらご確認下さい。・当店は海外(韓国)より日本国内へ発送しておりますため、海外転送サービスのご利用はいただけません。・一部商品は国内の提携先倉庫から配送されます。・国内配送の商品は国内でのお買い物と同じく消費税が発生いたします。関税はかかりません。＊色がある場合、モニターの発色の具合によって実際のものと色が異なる場合がある。 広告文責d'Alba Global Co., Ltd. Tel：+82-2-332-7727 製造国韓国 商品区分化粧品 商品に関するお問い合わせ先楽天市場「d´Alba公式楽天"
+  "caption": "商品名冬の濃密保湿セット メーカー（販売元）dalba 輸入者名本商品は個人輸入商品のため、購入者の方が輸入者となります。 商品詳細※各商品の詳細ページをご確認ください。 注意事項【注意事項】・当店でご購入された商品は、原則として、「個人輸入」としての取り扱いになり、韓国のインチョンからお客様のもとへ直送されます。＊送付先は必ず〈宛名、住所、連絡先〉すべて個人様の情報でのご注文をお願い致します。＊受取人及び送付先ご住所が会社名や法人名、団体名等の場合、個人輸入扱いとならず輸入通関の際に通関不可となります。該当の問題で商品が返送された場合は追加送料が発生し、お客様のご負担となります点予めご了承ください。・個人輸入される商品は、全てご注文者自身の「個人使用・個人消費（日本に居住する者に寄贈される物で、当該寄贈を受ける者の個人的な使用に供される場合を含みます。）」が前提となります。第三者への譲渡・転売が法令で禁止されるもの（医薬品、医薬部外品、化粧品等を含みますが、これに限られません。）もございますのでご注意下さい。・通関時に関税・輸入消費税が課税される可能性があります。・課税額はご注文時には確定しておらず、通関時に確定しますので、商品の受け取り時に着払いでお支払いください。詳細はこちらご確認下さい。・当店は海外(韓国)より日本国内へ発送しておりますため、海外転送サービスのご利用はいただけません。・一部商品は国内の提携先倉庫から配送されます。・国内配送の商品は国内でのお買い物と同じく消費税が発生いたします。関税はかかりません。＊色がある場合、モニターの発色の具合によって実際のものと色が異なる場合がある。 広告文責d'Alba Global Co., Ltd. Tel：+82-2-332-7727 製造国韓国 商品区分化粧品 商品に関するお問い合わせ先楽天市場「d´Alba公式楽天",
+  "posted_text": "#PR クリスマス、まだ決めてない人へ\n公式 ミスト 福袋 スプレー 美容液\n★4.84・レビュー663件\n6,160円\n使ってる人いたら感想ください\n#楽天購入品\n▶ROOMはプロフから",
+  "posted_at": "2026-12-06T07:01:10"
+ },
+ "gensenstore:10000323": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "gensenstore:10000323",
+  "name": "【半額＋500円OFF】楽天上半期ランキング入賞 モアサナイト リング フルエタニティ 指輪 レディース ジュエリー アクセサリー 18金 金属アレルギー対応 18K ゴールド ホワイトゴールド コーティング ピンクゴールド 7号 9号 11号 13号 ピンキーリング SV925 送料無料",
+  "price": 8000,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ruauo.72d3y05f.g00ruauo.72d3z08a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgensenstore%2Fetc-mr01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgensenstore%2Fi%2F10000323%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ruauo.72d3y05f.g00ruauo.72d3z08a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgensenstore%2Fetc-mr01%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/gensenstore/cabinet/07951360/08468230/mr01sam2026.jpg?_ex=600x600",
+  "shop_name": "Velenette【ヴェレネット】",
+  "review_count": 2298,
+  "review_average": 4.46,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "【1年保証】Velenette ダイヤモンド の2.5倍の輝き エタニティ プロング 引っかかりにくい チャネルセッティング 18KGP シルバー925 重ね付け 高見え 結婚式 プレゼント ラッチ LATCH",
+  "genre_id": "100487",
+  "score": 14.97,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/gensenstore/cabinet/07951360/08468230/mr01sam2026.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/gensenstore/cabinet/07951360/08468230/mr01sl_1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/gensenstore/cabinet/07951360/08468230/full5_latch_.jpg?_ex=600x600"
+  ],
+  "caption": "商品名 【ダイヤモンドの2.5倍の輝き】モアサナイト フル エタニティリング 素材 18金コーティング・18金ホワイトゴールドプレーティング（地金SV925）ストーン： ストーン モアサナイト タイプ/サイズ フルエタニティ：7号・9号・11号・13号 フルエタニティ Latch：7号・9号・11号・13号 カラー 日本人の肌色に合わせた シルバー【18Kプラチナカラー】/ゴールド【18Kプレミアム配色】/ピンクゴールド【18Kローズゴールド】 仕様 金属アレルギー対応 18kwgp K18コーティング SV925 18金 GP WGP ホワイト ゴールドプレーテッド ロジウムコーティング プラチナ仕上げ モアサナイトのグレード カラー : D カラー | クラリティ : IF | カット : 3xexcellent H&C ハート&キューピッド ラボグロウンダイヤとの違い ラボグロウンダイヤモンド（人工ダイヤモンド）とモアサナイトは、どちらも人工的につくられているという点は共通ですが、物質的・化学的特性が異なる全くの別の宝石です。- moissanite - モアサナイトが炭化ケイ素を原料としているのに対し、人工ダイヤモンドは天然ダイヤモンドと同じ炭素を原料としています。モアサナイトはダイヤモンドに非常に似ていながらも、2.5倍ともいわれる輝きと高い耐久性、衝撃への強さ(靭性)、曇りにくさ(低親油性)、耐熱性などにおいてはより優れた性質を持っています。 安い 本物 綺麗 ブリリアント ハートアンドキューピッド エクセレント ファイア ショップ ヴェレネット velenette 用途 ギフト プレゼント セール 人気 贈り物 ご褒美 自分用 コーデ 格上げ オケージョン 高見えスタイル コーディネイト 普段使い 韓国 休日 おでかけ 通学用 通勤用 旅行 パーティー イベン"
+ },
+ "exception5251:10000460": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "exception5251:10000460",
+  "name": "【楽天ランキング1位】シーリングライト led おしゃれ 照明 電気 8畳 LEDシーリングライト リモコン 北欧 明るい 調光 調色 ライト リビング 子供部屋 寝室 和室 洋室 インテリア インテリア照明 カフェ リビング用 b-00032",
+  "price": 14980,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaejo.72d3y267.g00uaejo.72d3z378/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Fb-00032%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fexception5251%2Fi%2F10000460%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaejo.72d3y267.g00uaejo.72d3z378/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Fb-00032%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/imgrc0116604729.jpg?_ex=600x600",
+  "shop_name": "EXCEPTION本店",
+  "review_count": 3033,
+  "review_average": 4.42,
+  "affiliate_rate": 3.0,
+  "point_rate": 1,
+  "catchcopy": "レビュー特典あり☆シーリングライト 灯り 明り 照明 おやすみタイマ おしゃれ 取り付け簡単 リモコン付き 調光調色 EXCEPTION本店 エクセプション",
+  "genre_id": "300444",
+  "score": 14.53,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/imgrc0116604729.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/14191296/b-00032-1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/14191296/b-00032-02.jpg?_ex=600x600"
+  ],
+  "caption": "SNSバズり中アイテム SNS話題★ドライヤー クーポン配布中！ 大人気★収納ボックス クーポン配布中！ 大人気★マットレス クーポン配布中！ 密閉保存ボトル クーポン配布中！"
+ },
+ "sunnyside-shop:10003570": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "sunnyside-shop:10003570",
+  "name": "【期間限定石登場】20種類の天然石ヴェルメイユリング 誕生石 ラウンド4mm ゴールド 指輪 シルバー925 K18仕上げ レディース 5号 7号 9号 11号 13号 15号 17号 サファイア ラピスラズリ ガーネット ターコイズ アメジスト ムーンストーン ブラックオパール ローズクォーツ",
+  "price": 3850,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r2e5o.72d3y351.g00r2e5o.72d3zaa4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunnyside-shop%2Fe-543%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsunnyside-shop%2Fi%2F10003570%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r2e5o.72d3y351.g00r2e5o.72d3zaa4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunnyside-shop%2Fe-543%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sunnyside-shop/cabinet/e-500/e-543_01.jpg?_ex=600x600",
+  "shop_name": "sunny side",
+  "review_count": 323,
+  "review_average": 4.58,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "サルデーニャ産赤珊瑚 黒蝶貝 タンザナイト アイオライト 黒蝶貝 リビアングラス オニキス ペリドット トパーズ フリーサイズ ルビー シンプル 誕生石 20代 30代 40代 50代 プレゼント",
+  "genre_id": "100487",
+  "score": 14.16,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sunnyside-shop/cabinet/e-500/e-543_01.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sunnyside-shop/cabinet/sku/ring/e/e-543_gentei6.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sunnyside-shop/cabinet/sku/ring/e/e-543_07.jpg?_ex=600x600"
+  ],
+  "caption": "金属素材SILVER925 K18仕上げアメジスト 色パープル 石言葉:心の平和 誠実 2月誕生石【FEB】ガーネット 色レッド 石言葉:真実 友愛 1月誕生石【JAN】サファイア 色ブルー 石言葉:慈愛 誠実 9月誕生石【SEP】ラピスラズリ 色ブルー 石言葉:真実 幸運 12月誕生石【DEC】トパーズ 色ホワイト ブルー 石言葉:友情 11月誕生石【NOV】ペリドット 色グリーン 石言葉:夫婦和合 魔除け 8月誕生石【AUG】ターコイズ 色ブルー 石言葉:繁栄 旅の安全 12月誕生石【DEC】オニキス 色ブラック 石言葉:夫婦和合 魔除けムーンストーン 色ホワイト 石言葉:健康 幸運 恋の予感 6月誕生石【JUN】クリソプレーズ 色グリーン 石言葉:豊穣 平和オパール 色ホワイト ブラック ピンク 石言葉:純粋無垢 10月誕生石【OCT】アイオライト 色ブルー 石言葉:誠実 3月誕生石 【MAR】カルセドニー 色ブルー 石言葉:癒しローズクォーツ 色ピンク 石言葉:真実の愛ルビー 色レッド 石言葉:勇気 7月誕生石【JUL】アパタイト 色ブルー 石言葉:信頼 自信指輪のサイズ5号 7号 9号 11号 13号 15号 17号 フリーサイズ付属品なし（ロゴ入りベロアポーチは1点275円・税込でお付けできます）対象レディース 20代 30代 40代 50代関連ワード：20種類の天然石ヴェルメイユリング ラウンド4mm ゴールドカラー 指輪 細め SILVER925レディース 女性 シンプル 誕生日 プレゼント ギフト 20代 30代 40代 50代 SKU-B天然石のヴェルメイユリング　ラウンド4mm 手元に寄り添う、ひと粒の天然石。 細身の指輪に、4mmのラウンドカボションをひと粒。川崎の工房でひとつずつ石を留めています。約20種類の天然石から選べ、一本でも重ね付けでも、ふ"
+ },
+ "tsutsumi:10014152": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "tsutsumi:10014152",
+  "name": "【SALE】 K10ホワイトゴールド/K10ピンクゴールドピアス　ツーカラー",
+  "price": 20000,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pji6o.72d3yb4b.g00pji6o.72d3ze80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsutsumi%2Frpe843-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsutsumi%2Fi%2F10014152%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pji6o.72d3yb4b.g00pji6o.72d3ze80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsutsumi%2Frpe843-001%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tsutsumi/cabinet/image14/rpe843-001.jpg?_ex=600x600",
+  "shop_name": "ジュエリーツツミ",
+  "review_count": 113,
+  "review_average": 4.46,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "ジュエリーツツミ【送料・代引き手数料当社負担】離島含む",
+  "genre_id": "111061",
+  "score": 14.02,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsutsumi/cabinet/image14/rpe843-001.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsutsumi/cabinet/image12/rpe843-001.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tsutsumi/cabinet/image31/rpe843-001a.jpg?_ex=600x600"
+  ],
+  "caption": "シンプルな石の付かないピアス。交差するツートンカラーがオシャレ感をアップしてくれます。地金素材：K10WG/K10PG大きさ（縦×横）：約13×14mm幅：約2〜4.5mm※サイズガイドはこちら※有料ケースはこちら今日はどのジュエリーを着けよう？ 「どんな服にも合わせられる万能なピアスがあればいいな。」 「さりげなく周りと差がつくオシャレなピアスが欲しい！」 「ピアスはキャッチを無くすのが心配…。」 そんな願いを叶えてくれるピアスがあります。 &nbsp; &nbsp; &nbsp; これ一つで、毎日オシャレに 清涼感のあるホワイトゴールドと温かみのあるピンクゴールドの 2色が交差したデザインが、使いやすさの秘訣。 白いブラウスなどのオフィススタイルに、シックなワンピースでドレスアップした日に、 ラフなデニムなどのカジュアルスタイルに… 服装や髪形に合わせて表情を変え、 どんな時でもオシャレに馴染む万能ピアスです！ &nbsp; &nbsp; 2色のゴールドのラインがふとした仕草で光を煌きかえし、印象的な横顔に。 宝石を使わないミニマルなデザインは、シーンやファッションを選ばず 長く使える定番アイテムとして活躍します！ ぜひワードローブに加えてほしいオススメのピアスです！ &nbsp; 　　"
+ },
+ "vox:10016261": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "vox:10016261",
+  "name": "【12/11 09:59まで！超目玉】 リング 指輪 金属アレルギー ピンキーリング レディース 7号 9号 11号 13号 15号 ステンレス 敷き詰め キュービックジルコニア ストーン 重ね着け 重ねづけ 重ね付け メール便送料無料",
+  "price": 1952,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fd-bgf-mkr-7416%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvox%2Fi%2F10016261%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fd-bgf-mkr-7416%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/61/d-bgf-mkr-7416_1.jpg?_ex=600x600",
+  "shop_name": "JewelVOX　ジュエルボックス",
+  "review_count": 180,
+  "review_average": 4.31,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "リング 指輪 ステンレス アクセサリー キュービックジルコニア CZリング 重ね着け レディース 華奢 ゴールド シルバー 金 銀 カジュアル 結婚式 金属アレルギー 安心",
+  "genre_id": "100487",
+  "score": 13.87,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/61/d-bgf-mkr-7416_1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/61/d-bgf-mkr-7416_2.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/61/d-bgf-mkr-7416_3.jpg?_ex=600x600"
+  ],
+  "caption": "keyword : 指輪 リング 金属アレルギー 安心 レディース ステンレス水にも強く、金属アレルギーの方でも比較的安心して使えるお肌に優しいサージカルステンレス製のリングです。 上品に煌めくキュービックジルコニアをあしらったデザインで、女性らしさがぐっと高まります。 シンプルなデザインなので、他リングとの重ねづけもおすすめです！ ■商品詳細■ ▽サイズ： 約7号(約6～7号) / 約9号(約8～9号) / 約11号(約10～11号) / 約13号(約12～13号) / 約15号(約14～15号) リング幅：約0.3cm ▽素材： サージカルステンレス / キュービックジルコニア ▽カラー： ゴールド / シルバー ▽メール便：OK ※ステンレスはすべての方にアレルギー反応がでない事を保証するものではございません。 ※表面に細かなキズや凹み・色ムラがある場合がございます。 ※ハンドメイドのデザインリングな為、一点一点全てのリングサイズが多少異なりますので予めご理解頂きお買い求めください。 ※商品の撮影時の環境により、商品の色味や質感が異なって見える場合がございます。 メール便配送の詳細はこちら ラッピングについてはこちら リング 指輪 金属アレルギー ピンキーリング レディース 7号 9号 11号 13号 15号 ステンレス 敷き詰め キュービックジルコニア ストーン 重ね着け 重ねづけ 重ね付け"
+ },
+ "sheil-store:10020679": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "sheil-store:10020679",
+  "name": "【12/6限定！本日だけ39％OFF！】 ネックレス 金属アレルギー つけっぱなし ストーン ホースシュー チャーム ダイヤ きらきら 細見 華奢 細い チェーン ネックレス ゴールド シンプル アジャスター 可愛い 人気 トレンド ギフト プレゼント 奥さん",
+  "price": 1207,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00snu1o.72d3y50d.g00snu1o.72d3zaff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap0461%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsheil-store%2Fi%2F10020679%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00snu1o.72d3y50d.g00snu1o.72d3zaff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap0461%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sheil-store/cabinet/img42/ap0461.jpg?_ex=600x600",
+  "shop_name": "ピアス アクセサリー SHEIL",
+  "review_count": 167,
+  "review_average": 4.59,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "ネックレス 金属アレルギー対応 15日間返品保証",
+  "genre_id": "111029",
+  "score": 13.76,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sheil-store/cabinet/img42/ap0461.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sheil-store/cabinet/bnr3/1206_ap0461_i.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sheil-store/cabinet/img42/ap0461_1.jpg?_ex=600x600"
+  ],
+  "caption": "名称ホースシュー ストーン ネックレス素材サージカルステンレス18Kコーティングサイズ41cm+6cmカラーゴールド シルバー ピンクゴールド◆関連スタイルネックレス 金属アレルギー ホースシュー ダイヤ ストーン きらきら チャーム ボール ネックレス つけっぱなし ゴールド チェーン ネックレス ネックレス チェーン ネックレス シンプル ネックレス 華奢 レディース 人気 シンプル おすすめ おしゃれ かわいい 軽い 可愛い 金属アレルギー 金 華奢 結婚式 軽量 定番 取れにくい 抜け感 ノンアレルギー ギフト 女性 ぴったり プレゼント 大学生 安い 20代 30代 40代 取れない ファースト 和風 ワンポイント 彼女 友達 プチプラ 組み合わせ ギフト 誕生日 成人式 クリスマス お正月 バレンタインデー ホワイトデー 母の日 転職祝い 転勤祝い 引っ越し祝い 敬老の日 クリスマス 忘年会 ハロウィン 七五三 入学式 卒園式 卒業式 入園式 結婚式 披露宴 パーティ 2次会 仕事 プライベート オフィス 記念日 おしゃれ 可愛い プチプラ 人気 トレンド品番 AP0461 商品名 ホースシュー ストーン ネックレス 素材サージカルステンレス18Kコーティング カラー ゴールド、シルバー、ピンクゴールド サイズ・重さ41cm+6cm"
+ },
+ "vox:10019296": {
+  "first_seen": "2026-12-06T07:01:10",
+  "themes": [
+   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "theme": "クリスマス（18日後） × 20代女性（自分磨き・プチプラ・映え）",
+    "persona": "20s_woman",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "vox:10019296",
+  "name": "【12/11 09:59まで！超目玉】 ヘアクリップ ヘアアクセ ヘアアクセサリー バンスクリップ まとめ髪 ハーフアップ ヘアアレンジ 前髪クリップ 金具 シンプル おしゃれ レディース メール便送料無料",
+  "price": 1248,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fb-mkk-9976%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvox%2Fi%2F10019296%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fb-mkk-9976%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/sale/b-mkk-9976_1ss.jpg?_ex=600x600",
+  "shop_name": "JewelVOX　ジュエルボックス",
+  "review_count": 688,
+  "review_average": 4.66,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "ヘアクリップ エナメル アクリル素材 シンプル 金具 バンスクリップ ヘアアクセ おしゃれ オフィス 大人 レディース 結婚式 カジュアル",
+  "genre_id": "207052",
+  "score": 13.49,
+  "last_seen": "2026-12-06T07:01:10",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/sale/b-mkk-9976_1ss.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/88/b-mkk-9976_2.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/vox/cabinet/88/b-mkk-9976_3.jpg?_ex=600x600"
+  ],
+  "caption": "keyword : ヘアクリップ ヘアアクセサリー バンスクリップ ヘアアクセ丸みのある柔らかなフォルムがカジュアルスタイルにもきれいめコーデにも合わせやすいバンスクリップです。 エナメルのような艶やかなアクリル素材で、トレンド感あるニュアンスカラーが魅力的。 ハーフアップにぴったりな程よいサイズ感で使いやすいヘアクリップです。 ■商品詳細■ ▽サイズ： 全体：約W6.3×H4.0cm クリップ厚み：約2.7cm ▽カラー： ピンク / アッシュ / モカ / グレー / ブラウン / べっこう / ブラック ▽メール便：Ok ※製造工程上、表面には細かい傷や凹み・塗装の色ムラが見られる場合がございます。 メール便配送の詳細はこちら サイズ表記についてはこちら ラッピングについてはこちら ヘアクリップ ヘアアクセ ヘアーアクセサリー バンスクリップ まとめ髪 ハーフアップ ヘアアレンジ 前髪クリップ ゴールド 金具 シンプル デイリー カジュアル トレンド グレー モカ ブラウン アッシュ ピンク レディース 女性 30代 40代 50代 ポイント消化 消費 大人 おしゃれ"
  }
 }
