@@ -56,3 +56,30 @@
 
 - **20代男性のリピート候補**: 石英管ヒーター 電気ストーブ 足元 省エネ / SaiKuCo 深い眠り枕 枕カバー まくら / ボックスシーツ シングル シーツ あったか / チェスト 大容量 衣装ケース
 
+## 20:16 クリスマス（18日後） × 子育て世帯のママ・パパ
+
+1. **【SS限定★最大50%OFF】【楽天ランキング1位獲得】リング スパイク リング 指輪 レディース ニッケルフリー 高見**
+   - 価格: 2,200円 / ★4.5（576件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ta8ro.72d3y673.g00ta8ro.72d3zd14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fabaskdesign%2F20042528%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fabaskdesign%2Fi%2F10001748%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。ご要望の多かった小さいと大きいサイズを追加しました。シンプルな装いにこそ映える主役級リング。楽天ランキング1位、レビュー576件で★4.5。50%OFF。
+
+2. **【25%OFFクーポン配布中】12/11(金) 1:59まで【楽天1位・年間ランキング2025受賞】COCOBEAU ヘ**
+   - 価格: 1,000円 / ★4.56（2,165件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00r8tbo.72d3y5e1.g00r8tbo.72d3za56/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocobeau%2Far-hs-sm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocobeau%2Fi%2F10003522%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。裏返して洗濯しましょう。このほうが長持ちします。楽天ランキング1位、レビュー2,165件で★4.56。25%OFF（12/111:59まで）。
+
+3. **【スーパーセールで半額】楽天上半期ランキング入賞 モアサナイト リング フルエタニティ 指輪 レディース ジュエリー ア**
+   - 価格: 8,000円 / ★4.46（2,298件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ruauo.72d3y05f.g00ruauo.72d3z08a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgensenstore%2Fetc-mr01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgensenstore%2Fi%2F10000323%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。レビュー2,298件で★4.46。半額、送料無料。
+
+4. **【総合1位★クーポンで半額 12月17日AM9:59まで】( 菊芋 桑茶 100包 ) 送料無料 菊芋 菊芋茶 桑 桑の**
+   - 価格: 4,680円 / ★4.74（4,061件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qc6vo.72d3yb77.g00qc6vo.72d3zc73/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwakuwakuen%2Fkikuimokuwatea-100_1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwakuwakuen%2Fi%2F10000494%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。少量のお湯で濃いめに出して、氷で割ってアイスにしても美味しく召し上がれます。楽天ランキング1位、レビュー4,061件で★4.74。半額、送料無料。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **クリスマスで買うもの**: リング スパイク リング 指輪 レディース / 12 11 1:59まで COCOBEAU / 楽天上半期ランキング入賞 モアサナイト / 菊芋 菊芋茶 桑の葉 桑茶 桑の葉茶
+- **子育て世帯のママ・パパのリピート候補**: リング スパイク リング 指輪 レディース / 12 11 1:59まで COCOBEAU / 楽天上半期ランキング入賞 モアサナイト / 菊芋 菊芋茶 桑の葉 桑茶 桑の葉茶
+
