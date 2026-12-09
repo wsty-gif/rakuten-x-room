@@ -39349,6 +39349,13 @@
     "theme": "寒さ対策・冬支度（開催中） × 40代男性（家族・晩酌・車）",
     "persona": "40s_man",
     "event_type": "season"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "tenmafitsworld:10006047",
@@ -39365,7 +39372,7 @@
   "catchcopy": "チェスト 北欧 シンプル おしゃれ 4段 5段 7段 幅55 幅65 幅75 ホワイト グレー 収納 収納ケース 引出し 衣類収納 リビング 子供部屋 プラスチック",
   "genre_id": "400631",
   "score": 12.98,
-  "last_seen": "2026-12-09T07:01:15",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/fitschest_flat/fitschest_flat.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/tenmafitsworld/cabinet/review/bnr_review_sq.jpg?_ex=600x600",
@@ -52036,6 +52043,13 @@
     "theme": "寒さ対策・冬支度（開催中） × 30代男性（健康・効率化・家電）",
     "persona": "30s_man",
     "event_type": "season"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "netbaby:10053894",
@@ -52045,14 +52059,14 @@
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.72d3yfe6.g00pzd4o.72d3zc1c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F407047%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/047/407047.jpg?_ex=600x600",
   "shop_name": "楽天24 ベビー館",
-  "review_count": 103,
-  "review_average": 4.87,
+  "review_count": 105,
+  "review_average": 4.88,
   "affiliate_rate": 4.0,
   "point_rate": 1,
   "catchcopy": "パンパース / パンパース パンツ さらさらケア オムツ",
   "genre_id": "205198",
-  "score": 13.59,
-  "last_seen": "2026-12-08T12:01:17",
+  "score": 12.73,
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/047/407047.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/047/407047-2.jpg?_ex=600x600",
@@ -54421,6 +54435,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "shuuemura:10000021",
@@ -54437,7 +54458,7 @@
   "catchcopy": "",
   "genre_id": "405291",
   "score": 12.99,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14300436/imgrc0145521929.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/13416423/imgrc0139549546.jpg?_ex=600x600",
@@ -57443,6 +57464,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "shuuemura:10000780",
@@ -57459,7 +57487,7 @@
   "catchcopy": "毛穴の詰まり、角栓もオフ。 『落とす×整える』 Wの効果で、 毛穴レスなフレッシュ素肌へ導くクレンジング オイル",
   "genre_id": "405061",
   "score": 12.51,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14300436/imgrc0145521945.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/images/packshots/shu10350-2_v2.jpg?_ex=600x600",
@@ -57819,6 +57847,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "kamasho:10002784",
@@ -57835,7 +57870,7 @@
   "catchcopy": "フジテレビ・ノンストップ出演★7万個突破の大ヒットスイーツ♪",
   "genre_id": "214177",
   "score": 12.78,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kamasho/cabinet/syo1/baketu600-600.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kamasho/cabinet/k-baketu/new-bake2-b2.gif?_ex=600x600",
@@ -58329,6 +58364,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "oyasumi:10005715",
@@ -58345,7 +58387,7 @@
   "catchcopy": "20日間の返品保証あり｜1年間の品質保証あり｜ギフトラッピング無料｜19色から選べる【N】 【名入れ対応可（+1000円）】",
   "genre_id": "508241",
   "score": 12.87,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/oyasumi/cabinet/campaign/xmas/2026/s-500406xmas.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/oyasumi/cabinet/m104-2/s-500406-02.jpg?_ex=600x600",
@@ -61138,6 +61180,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "goodgoodsshop:10000354",
@@ -61147,14 +61196,14 @@
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3auo.72d3y3d8.g00t3auo.72d3z4d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodgoodsshop%2Fksw11x%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodgoodsshop%2Fi%2F10000354%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07202953/10690388/imgrc0106144456.jpg?_ex=600x600",
   "shop_name": "Good goods Shop",
-  "review_count": 7163,
+  "review_count": 7172,
   "review_average": 4.51,
   "affiliate_rate": 2.0,
   "point_rate": 1,
   "catchcopy": "写真＆動画撮影・音声録音・音楽再生・ゲーム機にもなる多機能子供腕時計",
   "genre_id": "564895",
   "score": 12.26,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07202953/10690388/imgrc0106144456.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07202953/10690388/imgrc0106144470.jpg?_ex=600x600",
@@ -61336,6 +61385,13 @@
     "theme": "クリスマス（16日後） × 20代女性（自分磨き・プチプラ・映え）",
     "persona": "20s_woman",
     "event_type": "gift"
+   },
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
    }
   ],
   "item_code": "netbaby:10028048",
@@ -61352,7 +61408,7 @@
   "catchcopy": "セガフェイブ / アンパンマン くみたてDIY ねじねじアンパンマンごうとねじねじだだんだんDX",
   "genre_id": "101914",
   "score": 12.67,
-  "last_seen": "2026-12-08T20:16:03",
+  "last_seen": "2026-12-09T12:01:19",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/257/4979750805257.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/257/4979750805257-2.jpg?_ex=600x600",
@@ -61625,5 +61681,139 @@
    "https://thumbnail.image.rakuten.co.jp/@0_mall/ko-cho/cabinet/jisseki2024.jpg?_ex=600x600"
   ],
   "caption": "セット内容 肉まん3個 / 黒豚生餃子15個 / 黒豚シウマイ5個 / エビシウマイ5個 / 海老ニラ焼まん5個 / 小龍包6個 / ゆずまん3個 賞味期限 製造日より30日 保存方法 要冷凍（-18度以下） 配送方法 冷凍便　 ご注意ください 加熱してお召し上がり下さい。輸送上の安全のため冷凍状態にしております。ご家庭でも冷凍で保存してください。 製造者 有限会社ミック神奈川県横浜市中区不老町1-1-14関内駅前エスビル7階セット内容 肉まん3個 / 黒豚生餃子15個 / 黒豚シウマイ5個 / エビシウマイ5個 / 海老ニラ焼まん5個 / 小龍包6個 / ゆずまん3個 / 賞味期限 製造日より30日 保存方法 要冷凍（-18度以下） 配送方法 冷凍便　 ご注意ください 加熱してお召し上がり下さい。輸送上の安全のため冷凍状態にしております。ご家庭でも冷凍で保存してください。 製造者 有限会社ミック神奈川県横浜市中区不老町1-1-14関内駅前エスビル7階"
+ },
+ "lecdirect:10002542": {
+  "first_seen": "2026-12-09T12:01:19",
+  "themes": [
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "lecdirect:10002542",
+  "name": "【12/4 19:59まで 30%OFF】 【メーカー公式】 テレビ放映 激落ちくん ケース付き ワイパー ホコリ取り 階段用 トレループ モップ レック ダイレクト",
+  "price": 1524,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.72d3y43c.g00pv4jo.72d3z4a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2F4903320166158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10002542%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.72d3y43c.g00pv4jo.72d3z4a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2F4903320166158%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/s/s01339_ld.jpg?_ex=600x600",
+  "shop_name": "レックダイレクト　楽天市場店",
+  "review_count": 736,
+  "review_average": 4.48,
+  "affiliate_rate": 3.0,
+  "point_rate": 1,
+  "catchcopy": "階段 曲がり角 自立 ケース ホコリ 埃 掃除 用品 クリーニング スポンジ",
+  "genre_id": "216005",
+  "score": 13.59,
+  "last_seen": "2026-12-09T12:01:19",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/s/s01339_ld.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/s/s01339_sub_rank.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/s/s01339_01.jpg?_ex=600x600"
+  ],
+  "caption": "★商品特徴★ ●狭い階段でも取り回しのしやすいショート柄タイプです。 ●棒状のモップなので、カーブしている階段の角等にも届きやすいです。 ●ケースがパカッと大きく開くので、溜まったホコリが簡単に捨てられます。 ●自立収納できるケース付きなので、リビング等で手に取りやすい場所に置きやすくいつでもサッとお掃除できます。 ●階段の奥行に合わせたモップサイズです。 ★商品詳細★ 品番：S01339 本体サイズ：6×6×70cm 柄＝ABS樹脂・ポリプロピレン・ポリアセタール・アルミニウム合金、ヘッド＝ポリプロピレン、ブラシ＝ナイロン・ポリエステル、ケース＝ポリプロピレン、クリーニングスポンジ＝発泡EVA樹脂・ポリエステルこちらもチェック トレループ シリーズ",
+  "posted_text": "#PR 外さないプレゼントはこれ\nテレビ放映 激落ちくん ケース付き ワイパー\n★4.48・レビュー736件\n30%OFF 12/4 19:59まで｜1,524円\n#楽天購入品\n▶ROOMはプロフから",
+  "posted_at": "2026-12-09T12:01:19"
+ },
+ "jewelrycastle:10007149": {
+  "first_seen": "2026-12-09T12:01:19",
+  "themes": [
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "jewelrycastle:10007149",
+  "name": "楽天1位受賞 馬蹄 ネックレス レディース 大人 女性 一粒 H&C プラチナ 18金 ゴールド 金属アレルギー対応 プレゼント 誕生日プレゼント ギフト 彼女 妻 20代 30代 40代 50代 上品 45cm チェーン クーポン レディースネックレス クリスマス",
+  "price": 13200,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rkhqo.72d3y097.g00rkhqo.72d3z3ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjewelrycastle%2Ftf6363n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjewelrycastle%2Fi%2F10007149%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rkhqo.72d3y097.g00rkhqo.72d3z3ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjewelrycastle%2Ftf6363n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjewelrycastle%2Fi%2F10007149%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jewelrycastle/cabinet/product01/necklace/nc2024/n6363-2408-00.jpg?_ex=600x600",
+  "shop_name": "JEWELRY CASTLE Lab Diamond",
+  "review_count": 2146,
+  "review_average": 4.63,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "クリスマスギフト クリスマスプレゼント ネックレス ギフト 女性への贈り物 誕生日 記念日 楽天1位 受賞 馬蹄 ネックレス レディース 大人 女性 用 プラチナ 18金 ゴールド 一粒 上品",
+  "genre_id": "111029",
+  "score": 12.24,
+  "last_seen": "2026-12-09T12:01:19",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/jewelrycastle/cabinet/product01/necklace/nc2024/n6363-2408-00.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/jewelrycastle/cabinet/product01/necklace/nc2024/n6363-2408-01.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/jewelrycastle/cabinet/product01/necklace/nc2024/n6363-2408-02.jpg?_ex=600x600"
+  ],
+  "caption": "よく一緒に購入されている商品0.3ct 0.5ct 1ct ピアス レディ…13,200円～ネックレス レディース 大人 女性 石 両吊り…12,100円～アレキサンドライト ネックレス レディース 2…22,000円 商品名 さり気ない幸運モチーフ 馬蹄 ネックレス 品番 TF6363N ブランド名 EVER BRILLIANCE（エヴァー・ブリリアンス） 地金・仕様素材 SV925スターリングシルバー プラチナ仕上又はK18ゴールド仕上（選べる2カラー） ※通常の20倍量のプラチナを用いたプレミアムコーティング ※アレルギー対策OK（ニッケルフリー） ストーン EVER BRILLIANCEカットジルコニア ハート＆キューピッド（H＆C） 1カラットタイプ：6.5mm 0.5カラットタイプ：5.5mm カラー：Dカラー相当（無色透明） カット：エクセレントカット クラリティー：FL・IF サイズ・重さ 1カラットタイプ：縦9mm×横9.5mm×高4.5mm 0.5カラットタイプ：縦7mm×横6mm×高4mm チェーン 日本製製ヴェネチアンチェーン又は、アズキチェーン 長さ：全長45cm 太さ：ベネチアン/0.85mm　アズキチェーン/約0.95mm 素材：SV925 カラー：プラチナ仕上げ又はゴールド仕上 仕様：スライドアジャスターチェーン ※無段階での長さ調整が可能です 納期 即納商品：ご注文（決済方法確定）より2営業日以内（あす楽対象） ※在庫切れの場合は別途ご連絡をさせていただきます 商品の説明 一見 シンプル な一粒 ネックレス のデザイン ですが、実はラッキーモチーフ の ホースシュー （ 馬蹄 ）♪ さりげない幸運デザインのセンターに ダイヤモンド 換算すると 0.5カラット 又は 1カラットを 一粒セッティング した 女性の欲張り心を満たしてくれる ネック"
+ },
+ "full-house:10000479": {
+  "first_seen": "2026-12-09T12:01:19",
+  "themes": [
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "full-house:10000479",
+  "name": "日本企業正規品・1年間保証／楽天1位 キッズ 腕時計 キッズスマートウォッチ 知育玩具 子供 自撮りカメラ ゲーム 音楽 アラーム 歩数計 録画録音 入園入学祝い キッズ腕時計 女の子 男の子 おもちゃ 誕生日 クリスマス プレゼント",
+  "price": 3980,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00s5p5o.72d3ye93.g00s5p5o.72d3ze8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffull-house%2Fy90%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffull-house%2Fi%2F10000479%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00s5p5o.72d3ye93.g00s5p5o.72d3ze8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffull-house%2Fy90%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffull-house%2Fi%2F10000479%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/full-house/cabinet/04693458/04713249/08305841/imgrc0112550381.jpg?_ex=600x600",
+  "shop_name": "FULL HOUSE 601",
+  "review_count": 3350,
+  "review_average": 4.49,
+  "affiliate_rate": 2.0,
+  "point_rate": 1,
+  "catchcopy": "【365日発送】動画撮影・写真 歩数計 自撮りカメラ 音声録音 音楽再生・ゲーム機にもなる多機能子供腕時計 キッズ腕時計 クリスマスプレゼント大人気",
+  "genre_id": "564895",
+  "score": 12.21,
+  "last_seen": "2026-12-09T12:01:19",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/full-house/cabinet/04693458/04713249/08305841/imgrc0112550381.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/full-house/cabinet/kidswatch/09544522/imgrc0097467020.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/full-house/cabinet/kidswatch/09544522/imgrc0097467021.jpg?_ex=600x600"
+  ],
+  "caption": "商品仕様 本体素材 PC+ABS ハンド素材 シリコン スクリーン 1.54インチIPSカラースクリーン 写真 30万画素 本体寸法 240＊42＊13mm 本体質量 約45.5g バッテリー容量 750mAh 仕様対象 3歳以上のお子様 セット内容 本体、USBケーブル、日本語取扱説明書 保証期間 ご購入日から1年間 商品特徴 【1.54インチ大画面と多種類な時計デザイン】 小さなお子様でも使いやすい1.54インチ大画面と滑らかで手触りのタッチ操作を実現！初期画面の時計画面には沢山のデザインからお好きな画面をお選び頂けます。1度選んでも変更は自由自在なので、プレゼントする時も、お子様のデザインや色の好みを気にすることなく安心です。 【写真とビデオ録画が可能】 正面と側面のダブルカメラ（30万高画素）を搭載しております、お子様の目線でご自宅やご家族、お友達、ペットの姿など、いつでもどこでも思うがままに撮った画像や映像を綺麗に保存できます！ 【音声録音機能】 音声録音機能でお子様にとっての音の世界を記録しましょう！ お子様の感性で、気づいた音や記録したい言葉など、急に録りたくなったらワンタッチ操作だけ！普段の学校での出来事を高音質で録音でき、メモをとらなくても大丈夫！音楽再生機能によりミュージックプレーヤーとしての利用も可能です。（音量調整もできます） 【タイムスケジュール管理機能】 カレンダー、アラーム機能など、時間を設定することで学習と遊び時間の区切りを意識できます。タイムスケジュール管理の練習になります。 【英語学習機能】 キャラクターをタップすると、英語での時刻の発音を教えてくれます。英語の知識を身に付けられる新しい機能です。 【知育ゲーム内蔵機能】 知育パズルゲーム6つも入っており、お子様の反応能力と思考力を鍛え、幼少期の知性レベルアップをサポートします。 【安心の"
+ },
+ "woodypuddy:10001340": {
+  "first_seen": "2026-12-09T12:01:19",
+  "themes": [
+   {
+    "date": "2026-12-09",
+    "slot": "noon",
+    "theme": "クリスマス（15日後） × 子育て世帯のママ・パパ",
+    "persona": "mama",
+    "event_type": "gift"
+   }
+  ],
+  "item_code": "woodypuddy:10001340",
+  "name": "【特典付き】はじめてのつみき リング10 RING10(リングテン) 知育玩具 1歳 木のおもちゃ 積み木 【 ウッディプッディ WOODYPUDDY 1歳半 2歳 3歳 紐通し 木製 ベビー 赤ちゃん つみき 紐とおし 知育 子供 幼児 クリスマス プレゼント 】",
+  "price": 5280,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q63xo.72d3y748.g00q63xo.72d3z070/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwoodypuddy%2Fg03-1171%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwoodypuddy%2Fi%2F10001340%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q63xo.72d3y748.g00q63xo.72d3z070/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwoodypuddy%2Fg03-1171%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwoodypuddy%2Fi%2F10001340%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/woodypuddy/cabinet/item/thum/g03-2037_m.jpg?_ex=600x600",
+  "shop_name": "おままごと知育 ウッディプッディ",
+  "review_count": 2151,
+  "review_average": 4.53,
+  "affiliate_rate": 3.0,
+  "point_rate": 1,
+  "catchcopy": "成長に合わせた遊びが40種類以上 誕生日 指先トレーニング 幼児 キッズ プレゼント 知育玩具 1歳",
+  "genre_id": "201605",
+  "score": 12.14,
+  "last_seen": "2026-12-09T12:01:19",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/woodypuddy/cabinet/item/thum/g03-2037_m.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/woodypuddy/cabinet/item/educational_toy/g05-2037/g03-2037_18.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/woodypuddy/cabinet/item/educational_toy/g05-2037/g03-2037_1.jpg?_ex=600x600"
+  ],
+  "caption": "よく一緒に購入されている商品はじめてのおままごと グツグツ煮込みお料理セッ…16,500円はじめてのおままごと レンコン1,100円はじめてのおままごと 食器7点セット2,530円 セット内容 ・リング50個（全5色×各10個ずつ） ・積み木【顔】×5種/各1個 ・積み木【帽子】×5種/各1個 ・サイコロ×2種/各1個 ・ソーイング紐×1本 ・スタンド×1 ・遊び方紹介シート×1冊 ノベルティ内容 ・ホワイトリング×5個 メーカー ウッディプッディ 対象年齢 1.5才～4才 素材 天然木（顔・リング・帽子・サイコロ・ソーイング・スタンド） 綿ヒモ（ソーイング） 原産国 中国 パッケージサイズ W310xH193xD76(mm) 安全基準 ST(玩具安全基準)取得 食品衛生法検査済 備考 ・表記寸法より多少の誤差が生じる場合もございます。 ・製造時期によって、色やデザイン、パッケージなど画像と多少異なる場合があります。 ウッディプッティ 0歳 0才 12か月 1歳 1才 一歳 一才 1歳半 1才半 1.5歳 1.5才 2歳 2才 3歳 3才 木のおもちゃ こども 子ども 子供 お誕生日 バースデー バースデイ プレゼント ギフト 木製玩具 知育玩具 積み木 積木 つみき クリスマス お誕生日プレゼント 赤ちゃん ベビー 男の子 女の子 男 女 出産祝い ベビーシャワー 節句 御祝 お祝い 内祝い 安心 安全 シンプル 天然木 お片付け おかたづけ かわいい インスタ 子どものおもちゃ 関連遊び おすすめ インテリア トイ プログラミング教育 wooden toy 類似商品はこちらはじめてのボードゲーム さかなつリバーシ4,950円はじめてのつみき 音いろつみき 5,500円積み木 音 はじめてのつみき おとつむ5,500円積み木 音 知育玩具 1歳 はじめてのつみき …5,5"
  }
 }
