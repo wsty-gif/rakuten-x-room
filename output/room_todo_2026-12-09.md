@@ -56,3 +56,29 @@
 - **クリスマスで買うもの**: テレビ放映 激落ちくん ケース付き ワイパー / 5種 武田ハム 食品 牛肉 豚肉 / 選べる 2枚 セット クリスマス 飾り / 子供 誕生日プレゼント アリスの
 - **子育て世帯のママ・パパのリピート候補**: テレビ放映 激落ちくん ケース付き ワイパー / 5種 武田ハム 食品 牛肉 豚肉 / 選べる 2枚 セット クリスマス 飾り / 子供 誕生日プレゼント アリスの
 
+## 20:16 寒さ対策・冬支度（開催中） × 30代女性（暮らし・時短・コスパ）
+
+1. **【期間限定】半額クーポン有！12/9 00:00 ~12/11 09:59まで！【公式】オルナオーガニック【楽天 限定】**
+   - 価格: 11,000円 / ★4.58（1,462件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00t45po.72d3yc1b.g00t45po.72d3ze3e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2Fmanual-fukubukuro-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000951%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 忙しい平日の味方。レビュー1,462件で★4.58。半額（12/1109:59まで）、送料無料。
+
+2. **遮光カーテン オーダーカーテン 遮光率99.99% 選べる48色 無地 防炎 1級遮光 カーテン オーダー HAUSKA**
+   - 価格: 2,800円 / ★4.44（782件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s3auo.72d3y656.g00s3auo.72d3z84c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faiika%2Fct9055%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faiika%2Fi%2F10007353%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 毎日の家事がちょっとラクになるやつ。北欧の自然や風景を意識した48色のカラーバリエーションを展開。なじみやすい色合いがそろっています。レビュー782件で★4.44。送料無料。
+
+3. **【15%OFF!楽天スーパーSALE】SwitchBot カーテン カーテン3 自動 開閉 スイッチボット 遠隔操作 取**
+   - 価格: 7,610円 / ★4.61（650件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00uc4wo.72d3y801.g00uc4wo.72d3zb17/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswitchbot%2F10000109%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fswitchbot%2Fi%2F10000115%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 買い置きしておくと安心なもの。工事が苦手な方でも手軽に導入でき、簡単で快適なスマートライフを楽しめます。カーテンレールに取付簡単工事・配線は一切不要、誰でもワンタッチで設置完了。レビュー650件で★4.61。15%OFF。
+
+4. **《大特価25%OFF！！》【SALONIA サロニア スムースシャイン ドライヤー】送料無料低温風 ダメージshb 大風**
+   - 価格: 9,900円 / ★4.34（623件） / 料率 2.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00r23no.72d3y9ef.g00r23no.72d3z700/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fsal016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-beauty-labo%2Fi%2F10002650%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 買い置きしておくと安心なもの。レビュー623件で★4.34。25%OFF、送料無料。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **30代女性のリピート候補**: 00:00 ~12 11 09:59まで！ / 遮光カーテン オーダーカーテン 選べる48色 / SwitchBot カーテン カーテン3 / ダメージshb 大風量 sms
+
