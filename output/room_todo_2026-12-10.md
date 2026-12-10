@@ -66,3 +66,50 @@
 
 - **20代男性のリピート候補**: 10 0時～ ワゴン キャスター付き / 10:00から10:59まで / 楽天1位 全部洗える 布団セット 高反発 / 着る毛布 2種類の生地 袖がまくれる / ルームウェア レディース ワンピース
 
+## 19:31 クリスマス（14日後） × 子育て世帯のママ・パパ（20時セール前）
+
+1. **＼31％オフ！／2,280円→1,573円 塩昆布 無添加 化学調味料不使用『3袋セット塩昆布』【メール便1通2セットま**
+   - 価格: 2,280円 / ★4.59（1,622件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rk7co.72d3y615.g00rk7co.72d3zcf3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftarunoaji%2Fshio-konbu_03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftarunoaji%2Fi%2F10000405%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。子どもがいる家で助かった系。レビュー1,622件で★4.59。31%OFF。気になる人はお気に入り登録を。
+
+2. **【12/9限定！1日だけ半額SALE！】 ネックレス 金属アレルギー コイン チャーム レイヤード風 チェーン ペンダン**
+   - 価格: 1,245円 / ★4.42（110件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00snu1o.72d3y50d.g00snu1o.72d3zaff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap0408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsheil-store%2Fi%2F10020597%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。まとめ買いしておくと楽になるもの。ネックレス金属アレルギー対応15日間返品保証。レビュー110件で★4.42。半額。気になる人はお気に入り登録を。
+
+3. **「12/10 限定先着 トップバナーにて最大1000円クーポン配布中」【オンライン限定価格】かえちゃOh!! まほうのサ**
+   - 価格: 4,997円 / ★4.8（30件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00prr4o.72d3yfd7.g00prr4o.72d3z1be/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoysrus%2F743628900%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoysrus%2Fi%2F10683518%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。まとめ買いしておくと楽になるもの。お風呂でもお部屋でも遊べる。お湯と氷水で何度でも色が変わっちゃう。レビュー30件で★4.8。4,997円。配送日も一緒に確認を。
+
+4. **選べる リンツ リンドール 9種50粒アソート 1種50粒単品セット 超大容量セット！ オリジナルセット 個包装 詰め合**
+   - 価格: 2,980円 / ★4.81（31件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00sl9eo.72d3y882.g00sl9eo.72d3z2ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcerestshop%2Fi%2F10011151%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。ママ友の間でよく話題になるやつ。レビュー31件で★4.81。送料無料。セール中に補充しておくと安心です。
+
+5. **【予約販売早期終了! 4日20時乞うご期待!】【VT 大容量 パック 2種セット】総合ランキング1位【 スージング シー**
+   - 価格: 5,016円 / ★4.66（742件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tdwho.72d3y76b.g00tdwho.72d3z7bf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvtcosmetic-official%2Fsoothingmask_set_adsm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvtcosmetic-official%2Fi%2F10000828%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。子どもがいる家で助かった系。毎日使える、夏の肌を守るアイスマスク・暑い夏に1日1パック。Panaxを配合。楽天ランキング1位、レビュー742件で★4.66。5,016円。セール中に補充しておくと安心です。
+
+6. **＼MAX60%OFFセール／ ＼公式限定2年保証／ Daniel Wellington ダニエルウェリントン DW リン**
+   - 価格: 11,704円 / ★4.79（39件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00t90go.72d3y0da.g00t90go.72d3zc5b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdanielwellington%2F564%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdanielwellington%2Fi%2F10002205%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。ママ友の間でよく話題になるやつ。レビュー39件で★4.79。60%OFF。セール中に補充しておくと安心です。
+
+7. **アクセサリーケース ジュエリーケース アクセサリー収納『コフレ ジュエリーボックス』アクセサリーボックス nn24**
+   - 価格: 4,720円 / ★4.29（358件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qntmo.72d3y6a1.g00qntmo.72d3z060/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fffws%2Ff0900008%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fffws%2Fi%2F10006298%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。子どもがいる家で助かった系。レビュー358件で★4.29。4,720円。在庫が動きやすいので早めに。
+
+8. **【セールで半額】ダイヤモンドの2.5倍の輝き モアサナイト リング フルエタニティ ワイド スリム タイプ 指輪 レディ**
+   - 価格: 7,900円 / ★4.59（750件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ruauo.72d3y05f.g00ruauo.72d3z08a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgensenstore%2Fj025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgensenstore%2Fi%2F10000405%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 今日は5と0のつく日。楽天カード払いでポイント4倍（エントリー必須）。まとめ買いしておくと楽になるもの。レビュー750件で★4.59。半額。気になる人はお気に入り登録を。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **クリスマスで買うもの**: 塩昆布 無添加 / ネックレス 金属アレルギー コイン チャーム / 「12 10 かえちゃOh!! / 選べる リンツ リンドール / 総合ランキング1位 顔パック アゼライン酸 / Daniel Wellington / アクセサリーケース ジュエリーケース / モアサナイト リング フルエタニティ ワイド
+- **子育て世帯のママ・パパのリピート候補**: 塩昆布 無添加 / ネックレス 金属アレルギー コイン チャーム / 「12 10 かえちゃOh!! / 選べる リンツ リンドール / 総合ランキング1位 顔パック アゼライン酸 / Daniel Wellington / アクセサリーケース ジュエリーケース / モアサナイト リング フルエタニティ ワイド
+
