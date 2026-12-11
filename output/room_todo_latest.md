@@ -1,85 +1,31 @@
-# 楽天ROOMに追加する商品（2026-12-11）
+# 楽天ROOMに追加する商品（2026-12-12）
 
 手順: 商品URLを開く → 共有 → 「ROOMに投稿」 → コメントを貼って投稿。
 夜の分は20時までに入れておくと、購買ピーク（21〜24時）に乗ります。
 
-## 07:01 クリスマス（13日後） × 30代男性（健康・効率化・家電）
+## 07:01 寒さ対策・冬支度（開催中） × 30代男性（健康・効率化・家電）
 
-1. **【公式】アンリミテッド ラスティング フルイド リキッド ファンデーション ファンデ 美容液ファンデーション コスメ メ**
-   - 価格: 7,700円 / ★4.71（1,378件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tl4no.72d3yc14.g00tl4no.72d3ze52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu10128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshuuemura%2Fi%2F10000021%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。皮脂、汗に強く、崩れにくい機能はそのままに、乾燥感を軽減。素肌に溶け込むようにフィットし、素肌感のあるツヤ肌を演出。レビュー1,378件で★4.71。7,700円。
+1. **【1種類を選べる】アタックZERO 洗濯洗剤 詰替用(1460g×6個入)【アタックZERO】**
+   - 価格: 10,794円 / ★4.77（1,391件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00r136o.72d3y0bd.g00r136o.72d3za29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404888%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11128650%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 時短になる系。買い物や詰め替え頻度・ストックの収納スペースが少なくてラク。少ない使用量でも長く使える。レビュー1,391件で★4.77。10,794円。
 
-2. **【楽天1位★ラッピング無料】 アクセサリーキット メイキングトイ ハンドメイド ビーズおもちゃ 知育玩具 手作り アクセ**
-   - 価格: 1,980円 / ★4.55（1,647件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00t5i0o.72d3y225.g00t5i0o.72d3zf97/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiraku2017%2F10002182%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkiraku2017%2Fi%2F10002182%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。お子さんの知育玩具としても最適です。楽天ランキング1位、レビュー1,647件で★4.55。1,980円。
+2. **洗える ラグ 冬用 暖かい 撥水 ふわふわヘリンボン 90×130cm 130×180cm 180×180cm 180×**
+   - 価格: 4,400円 / ★4.6（157件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qa1ho.72d3ye89.g00qa1ho.72d3z1a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcucan%2Ffwhrr-90-130%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcucan%2Fi%2F10026993%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 時短になる系。どのサイズも汚れたら洗濯機で洗えるます。ふっかふかフランネルジャガードと空気を含んだ軽量メッシュの癒しラグ。レビュー157件で★4.6。4,400円。
 
-3. **【再販開始】 お風呂OK ！【世界最小クラス】 小さい フープピアス 金属アレルギー ピアス つけっぱなし 小さめ 可愛**
-   - 価格: 1,200円 / ★4.79（421件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s83do.72d3y082.g00s83do.72d3zedc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthreenine%2Fspu077%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthreenine%2Fi%2F10000498%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。時短になる系。とにかくミニマムに、着け心地にこだわりました。サージカルステンレスなので、錆びにくく付けっぱなしピアスとしてご利用いただけます。レビュー421件で★4.79。送料無料。
+3. **ハマる寝心地！まさに、沼。 掛け布団 抗菌 防臭 調温 調湿 洗える 洗濯ネット 付き 掛布団 掛ふとん 掛けふとん か**
+   - 価格: 5,999円 / ★4.55（139件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ppglo.72d3y3f0.g00ppglo.72d3z552/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F80100142%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10056457%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: スペック比較して残ったやつ。同シリーズの4点セットはこちらシングルサイズ合わせてもっと気持ちいい。レビュー139件で★4.55。5,999円。
 
-4. **キッズカメラ★日本公式★リトポラ 2026 楽天受賞ショップ 32GBカード付き 1年保証 ゲームなし ゲームあり ロッ**
-   - 価格: 4,980円 / ★4.5（5,172件） / 料率 2.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00tt81o.72d3yf79.g00tt81o.72d3ze05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrowder%2F10000308%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrowder%2Fi%2F10000378%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。スペック比較して残ったやつ。写真撮影においては、カラーフィルターやかわいい柄などのフレームを付けることも可能です。写真を撮ることはもちろん、動画の撮影をしたり、知育ゲームで遊ぶことも出来ます。レビュー5,172件で★4.5。4,980円。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: アンリミテッド ラスティング フルイド / アクセサリーキット メイキングトイ / お風呂OK 小さい フープピアス / キッズカメラ 日本公式 リトポラ 2026
-- **30代男性のリピート候補**: アンリミテッド ラスティング フルイド / アクセサリーキット メイキングトイ / お風呂OK 小さい フープピアス / キッズカメラ 日本公式 リトポラ 2026
-
-## 12:02 寒さ対策・冬支度（開催中） × 子育て世帯のママ・パパ
-
-1. **累計39万set突破 布団セット 超増量タイプ 抗菌 防臭 カバー付き 7点 9点 フェザー100% シングル セミダブ**
-   - 価格: 7,999円 / ★4.24（20,846件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ppglo.72d3y3f0.g00ppglo.72d3z552/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F61190032%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10012032%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: ママ友の間でよく話題になるやつ。寝具に収納ケースが付いた7点セット。全部洗えて、いつも快眠。レビュー20,846件で★4.24。7,999円。
-
-2. **カラーボックス A4 2段/3段/4段/5段 幅25/40 奥行29 高さ73.5/109/144.5/180 cm 収**
-   - 価格: 4,299円 / ★4.47（657件） / 料率 3.0% / P10倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pui9o.72d3y639.g00pui9o.72d3zc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqy724%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10017153%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 子どもがいる家で助かった系。レビュー657件で★4.47。ポイント10倍で実質3,869円、送料無料。
-
-3. **【15%OFFクーポン 12/14 23:59迄】頑丈 収納ワゴン ラック キャスター付き 奥行76 高さ64.5 幅2**
-   - 価格: 8,499円 / ★4.44（965件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pui9o.72d3y639.g00pui9o.72d3zc91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fxu410%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10026109%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: ママ友の間でよく話題になるやつ。レビュー965件で★4.44。15%OFF（12/1423:59まで）、送料無料。
-
-4. **【期間限定】半額クーポン有！12/10 0:00～12/11 9:59まで！【公式】オルナオーガニック モイスチャー シ**
-   - 価格: 8,920円 / ★4.63（1,667件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00t45po.72d3yc1b.g00t45po.72d3ze3e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2Fmanual-moisture4set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10001040%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 子どもがいる家で助かった系。美容室専売品・サロン専売品クオリティ優しい使い心地の天然由来洗浄シャンプー。MadeinJAPAN企画、商品作り、販売全てが日本製。レビュー1,667件で★4.63。半額（12/119:59まで）、送料無料。
+4. **evernavy エバーネイビー セルフカットリブ タイトスカート 8サイズ展開(S-XL/トール) バックスリット無し**
+   - 価格: 4,590円 / ★4.5（278件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rnxio.72d3ya8f.g00rnxio.72d3z0b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fantelp%2F8000050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fantelp%2Fi%2F10005786%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: 毎日使うものほど良い物を、の代表。レビュー278件で★4.5。4,590円。
 
 ### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
 
-- **子育て世帯のママ・パパのリピート候補**: 累計39万set突破 布団セット / カラーボックス A4 2段 3段 4段 5段 / 頑丈 収納ワゴン ラック キャスター付き / 10 0:00～12 11 9:59まで！
-
-## 20:16 クリスマス（13日後） × 20代女性（自分磨き・プチプラ・映え）
-
-1. **【クーポン利用で1,200円！！】スリムデザイン ラリエット ロングネックレス Y字 /ラリエットネックレス/大人可愛い**
-   - 価格: 2,200円 / ★4.56（172件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qzvao.72d3y0bd.g00qzvao.72d3z282/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswarotonya%2Fhctn-640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fswarotonya%2Fi%2F10001432%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。プチプラで探してる人に。コーディネートの幅が広がる★縦長細見えハイクオリティロングネックレス。レビュー172件で★4.56。2,200円。
-
-2. **【スーパーSALE最終日！トライアル半額！】 【ネックレス、ピアスの3点セット】 ピアス ネックレス 福袋 トライアルセ**
-   - 価格: 1,750円 / ★4.62（973件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00snu1o.72d3y50d.g00snu1o.72d3zaff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap_trial%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsheil-store%2Fi%2F10020681%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。SNSで見かけて気になってたやつ。レビュー973件で★4.62。半額。
-
-3. **【楽天スーパーSALE7,125円引き】＜100粒×3袋セット＞柔軟剤入り洗濯洗剤 アフューム エターナル ジェルマジッ**
-   - 価格: 7,125円 / ★4.93（96件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00uexxo.72d3y4e0.g00uexxo.72d3z634/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foujiseiyaku%2Farfum-et-100x3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foujiseiyaku%2Fi%2F10000473%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。自分へのご褒美にちょうどいい価格。香りで多くのユーザー様から支持を得ているアフューム干すたび、着るたび、ご褒美の香り。洗浄力1、抗菌力2、消臭3、柔軟、香りの5つの機能をカプセルに閉じ込めました。レビュー96件で★4.93。7,125円。
-
-4. **【12/10(木)21時スタート｜5時間限定 50%OFFセール】 ネックレス 2本セット サージカルステンレス 316**
-   - 価格: 1,090円 / ★4.55（755件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00u3oao.72d3y099.g00u3oao.72d3za33/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcraife%2Fnl-68%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcraife%2Fi%2F10000642%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。SNSで見かけて気になってたやつ。レビュー755件で★4.55。50%OFF、送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: スリムデザイン ラリエット ロングネックレス / ピアス ネックレス 福袋 トライアルセット / ＜100粒×3袋セット＞柔軟剤入り洗濯洗剤 / 21時スタート ネックレス 2本セット
-- **20代女性のリピート候補**: スリムデザイン ラリエット ロングネックレス / ピアス ネックレス 福袋 トライアルセット / ＜100粒×3袋セット＞柔軟剤入り洗濯洗剤 / 21時スタート ネックレス 2本セット
+- **30代男性のリピート候補**: アタックZERO 洗濯洗剤 詰替用 / 洗える ラグ 冬用 暖かい 撥水 / ハマる寝心地！まさに、沼。 掛け布団 抗菌 / evernavy エバーネイビー
 
