@@ -29,3 +29,30 @@
 
 - **30代男性のリピート候補**: アタックZERO 洗濯洗剤 詰替用 / 洗える ラグ 冬用 暖かい 撥水 / ハマる寝心地！まさに、沼。 掛け布団 抗菌 / evernavy エバーネイビー
 
+## 12:01 クリスマス（12日後） × 子育て世帯のママ・パパ
+
+1. **ボディピアス 軟骨ピアス リング フープ ピアス 金属アレルギー 16G 14G 18G シルバー ゴールド ピンクゴー**
+   - 価格: 1,980円 / ★4.45（3,276件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rc32o.72d3yb26.g00rc32o.72d3z445/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frinrinrin%2Fch-102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frinrinrin%2Fi%2F10009705%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。まとめ買いしておくと楽になるもの。レビュー3,276件で★4.45。1,980円。
+
+2. **200ml 300ml 調味料セット 選べる5本 ドレッシング 万能調味料 ギフト プレゼント アヒージョ サラダ ステ**
+   - 価格: 2,980円 / ★4.81（47件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00uetso.72d3y037.g00uetso.72d3zeb3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakeishoten%2Fpickset5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakeishoten%2Fi%2F10000090%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。レビュー47件で★4.81。送料無料。
+
+3. **はじめてのつみき リング10 RING10(リングテン) 知育玩具 1歳 木のおもちゃ 積み木 【 ウッディプッディ W**
+   - 価格: 5,280円 / ★4.53（2,151件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00q63xo.72d3y748.g00q63xo.72d3z070/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwoodypuddy%2Fg03-1171%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwoodypuddy%2Fi%2F10001340%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。レビュー2,151件で★4.53。5,280円。
+
+4. **クリスマス プレゼント ギフト 【楽天1位】王様の抱き枕 （100,000人が愛用！身体に合わせてビーズ素材がフィットす**
+   - 価格: 9,900円 / ★4.43（7,085件） / 料率 3.0% / P2倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00px5io.72d3y4ae.g00px5io.72d3z3f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foyasumi%2Fs-500406%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foyasumi%2Fi%2F10005715%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。Lサイズは腕も足も楽です。ラベンダー色も優しい色合いでかわいいです。楽天ランキング1位、レビュー7,085件で★4.43。ポイント2倍で実質9,702円。
+
+### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
+
+- **クリスマスで買うもの**: ボディピアス 軟骨ピアス リング フープ / 200ml 300ml 調味料セット / はじめてのつみき リング10 RING10 / クリスマス プレゼント ギフト 王様の抱き枕
+- **子育て世帯のママ・パパのリピート候補**: ボディピアス 軟骨ピアス リング フープ / 200ml 300ml 調味料セット / はじめてのつみき リング10 RING10 / クリスマス プレゼント ギフト 王様の抱き枕
+
