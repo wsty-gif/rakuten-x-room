@@ -1,85 +1,31 @@
-# 楽天ROOMに追加する商品（2026-12-13）
+# 楽天ROOMに追加する商品（2026-12-14）
 
 手順: 商品URLを開く → 共有 → 「ROOMに投稿」 → コメントを貼って投稿。
 夜の分は20時までに入れておくと、購買ピーク（21〜24時）に乗ります。
 
-## 07:01 クリスマス（11日後） × 30代男性（健康・効率化・家電）
+## 07:01 寒さ対策・冬支度（開催中） × 20代女性（自分磨き・プチプラ・映え）
 
-1. **御神環　サムハラリング正規品　SV9999　シルバーリング　スピリチュアル　守り指輪　プレゼント　開運グッズ　厄除けリン**
-   - 価格: 8,200円 / ★4.94（139件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00sn8jo.72d3y4a0.g00sn8jo.72d3z54a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdouichi%2Fbiiino112233%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdouichi%2Fi%2F10000130%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。レビュー139件で★4.94。8,200円。
+1. **オフィスコム デスクワゴン ワゴン キャスター付き 3段 サイドワゴン 鍵付き スチール ペントレー オールロック ホワ**
+   - 価格: 11,990円 / ★4.42（1,258件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qxcho.72d3y752.g00qxcho.72d3z0c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foffice-com%2F83991%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foffice-com%2Fi%2F10000086%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。たっぷり収納できる大容量の収納容量。バリエーション商品サイズ使いやすさ抜群のシンプルデザイン。レビュー1,258件で★4.42。11,990円。
 
-2. **両耳用ピアッサー ピナック2a 耳たぶ用 18ゲージ ファーストピアス つけっぱなし付き サージカルステンレス 14種類**
-   - 価格: 1,398円 / ★4.83（166件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00r4ijo.72d3y79e.g00r4ijo.72d3zecc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpiena-ac%2Fss-care-006-2ko%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpiena-ac%2Fi%2F10091494%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。毎日使うものほど良い物を、の代表。ポストは長めのタイプですので、耳たぶの厚い方でもお使いいただけます。同種2個セットとなりますので、別々のファーストピアスをご選択いただく事は出来ません。レビュー166件で★4.83。送料無料。
+2. **特価セット 次亜塩素酸水 アクアルファ・ナノ・フォルテ 特価セット 800ppm 1L＋200ppmスプレー300mL **
+   - 価格: 2,970円 / ★4.75（8,447件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rt83o.72d3y213.g00rt83o.72d3za64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsukoyakakomachi%2Faqarfa%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsukoyakakomachi%2Fi%2F10000004%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: SNSで見かけて気になってたやつ。(うがいにも便利。アクアルファf×ウルトラファインバブル（ナノバブル）でパワーアップ続行中。レビュー8,447件で★4.75。送料無料。
 
-3. **淡水パールネックレス【淡水真珠 専門店】パールネックレス カジュアル バロックパールネックレス バロックパール ネックレ**
-   - 価格: 3,950円 / ★4.69（65件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00ua41o.72d3y0ad.g00ua41o.72d3zcaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakaraya-dounan%2Fnekkuresu35%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakaraya-dounan%2Fi%2F10000144%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。スペック比較して残ったやつ。淡水パールネックレスは、カジュアルからフォーマルまで幅広いシーンで活躍します。結婚式や卒園式などのフォーマルな場面でも、本真珠の上品さが際立ちます。レビュー65件で★4.69。3,950円。
+3. **【MYGRAPHY】【 一年保証 】 [ カーテンレール 対応 ] 木製 ウッド ブラインド オーダーメイド 横型 ルー**
+   - 価格: 7,930円 / ★4.26（78件） / 料率 3.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00th0mo.72d3yca0.g00th0mo.72d3z461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmygraphy-japan%2Fwoodblind_w180_h120%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmygraphy-japan%2Fi%2F10000369%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。レビュー78件で★4.26。送料無料。
 
-4. **tower【 山崎実業 クリスマスツリー収納バッグ タワー 】クリスマスツリーケース 180cm オーナメント クリスマ**
-   - 価格: 3,520円 / ★4.58（375件） / 料率 3.0% / P5倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qn4oo.72d3y9b3.g00qn4oo.72d3zec9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-6909%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamayuu%2Fi%2F10020791%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。スペック比較して残ったやつ。クリスマスツリー・オーナメントをまとめて収納できる大容量の収納バッグ。ツリー収納悩みを解決してくれる便利な収納バッグです。レビュー375件で★4.58。ポイント5倍で実質3,344円、送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: 御神環 サムハラリング正規品 SV9999 / 両耳用ピアッサー ピナック2a 耳たぶ用 / 淡水パールネックレス パールネックレス / tower クリスマスツリーケース
-- **30代男性のリピート候補**: 御神環 サムハラリング正規品 SV9999 / 両耳用ピアッサー ピナック2a 耳たぶ用 / 淡水パールネックレス パールネックレス / tower クリスマスツリーケース
-
-## 12:01 寒さ対策・冬支度（開催中） × 30代女性（暮らし・時短・コスパ）
-
-1. **特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別**
-   - 価格: 6,820円 / ★4.63（757件） / 料率 3.0% / P5倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00qn4oo.72d3y9b3.g00qn4oo.72d3zec9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-1820%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamayuu%2Fi%2F10021017%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 毎日の家事がちょっとラクになるやつ。袋を引っ掛けるフレームタイプのゴミ箱だからゴミの回収・袋の取り換えも簡単。カウンターやキッチンラックの足元に収まり良いサイズでキャスター付きだから移動も楽ちん。レビュー757件で★4.63。ポイント5倍で実質6,479円。
-
-2. **超★激アツ★座椅子 リクライニング 6段階 こたつ ハイバック 1人掛け 折りたたみ コンパクト 厚さ 約11cm ウレ**
-   - 価格: 2,999円 / ★4.42（1,254件） / 料率 3.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.72d3yb92.g00pr3yo.72d3zea7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F7136420%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10098473%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 買い置きしておくと安心なもの。たっぷりのウレタンフォームが程よい弾力。コンパクトだからテーブルとの相性抜群。レビュー1,254件で★4.42。2,999円。
-
-3. **【12/11 10時~24H限定：1足あたり334円！】3足組 元祖裏起毛 靴下 冷えとり 履くカイロ あったか 靴下 **
-   - 価格: 1,000円 / ★4.21（643件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.72d3y742.g00q8qjo.72d3zf92/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fto2309-3812%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10036275%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 買い置きしておくと安心なもの。締め付け感を抑えたやわらかな履き口と、ウールのようなやさしい肌触りも魅力。内側には毛足の長いふわふわの裏起毛素材を使用。レビュー643件で★4.21。1,000円。
-
-4. **evernavy エバーネイビー カーブ デニム パンツ レディース ボトム カーブパンツ ワイドパンツ Gパン ジーパ**
-   - 価格: 6,590円 / ★4.23（403件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00rnxio.72d3ya8f.g00rnxio.72d3z0b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fantelp%2F8800021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fantelp%2Fi%2F10005599%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: 買い置きしておくと安心なもの。足元にたっぷり溜ま。evernavyからシルエットと着心地にこだわったカーブデニムが新登場。レビュー403件で★4.23。6,590円。
+4. **ニット トップス レディース コクーン ドルマン セーター ドルマンスリーブ ドルマンセーター ドルマンニット チュニッ**
+   - 価格: 4,999円 / ★4.38（254件） / 料率 4.0% / P1倍
+   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00s53co.72d3ye62.g00s53co.72d3z098/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhhh-style%2Fd948%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhhh-style%2Fi%2F10028982%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
+   - コメント: プチプラで探してる人に。商品説明シンプルでありながらお洒落なシルエットが叶うドルマンニットです。デコルテを綺麗に見せる深すぎないVネックデザインで顔周りもスッキリ。レビュー254件で★4.38。4,999円。
 
 ### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
 
-- **30代女性のリピート候補**: 特典付 tower / 激アツ 座椅子 リクライニング 6段階 / 3足組 元祖裏起毛 靴下 冷えとり / evernavy エバーネイビー カーブ
-
-## 20:16 クリスマス（11日後） × 子育て世帯のママ・パパ
-
-1. **【公式】MiNiPiC®【No.1受賞】レビュー10000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッ**
-   - 価格: 6,980円 / ★4.55（10,047件） / 料率 2.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00uf6fo.72d3y3c3.g00uf6fo.72d3z096/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frecred-online%2Fi%2F10000005%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。子どもがいる家で助かった系。ゲームなしで撮影を楽しめる。ゲームではなく、カメラとして使ってほしい、そんな切実なお声を反映させました。レビュー10,047件で★4.55。6,980円。
-
-2. **【12/12～13は20%OFFクーポン&P10倍】 リング ステンレス 指輪 レディース サージカルステンレス 金属ア**
-   - 価格: 1,360円 / ★4.47（1,598件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00q4ivo.72d3y55a.g00q4ivo.72d3z45f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox%2Fs-mkr-11391%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvox%2Fi%2F10020683%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。大切な方へ贈るお祝いやプレゼントに最適なギフト対応を承ります。シンプルながらも手元にアクセントを与えてくれる立体感とボリューム感が美しく映えます。レビュー1,598件で★4.47。20%OFF、送料無料。
-
-3. **【クーポン使用で8,000円！ 12/28(月) 9:59まで】ペアネックレス お揃い 大人 ペア ネックレス ブランド**
-   - 価格: 8,980円 / ★4.51（51件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pmlxo.72d3ya72.g00pmlxo.72d3z4be/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-housekiya%2F3010011pair%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-housekiya%2Fi%2F10444046%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。まとめ買いしておくと楽になるもの。シルバーカラーならではの落ち着いた色味が、コーディネートを選ばず毎日使いやすい印象に。毎日身に着けるアクセサリーだからこそ、肌への負担が少ない素材を使用しています。レビュー51件で★4.51。12/289:59まで。
-
-4. **【定期販売】パリトロ＆生チョコガトー切れはし10袋セット(送料無料)[12/17当店発送限定]**
-   - 価格: 3,900円 / ★4.78（129件） / 料率 4.0% / P1倍
-   - 商品URL: https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.72d3y81c.g00pjsxo.72d3z305/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fteiki-ptc-90-in%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10004008%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2
-   - コメント: クリスマスのプレゼント候補。ママ友の間でよく話題になるやつ。レビュー129件で★4.78。送料無料。
-
-### コレクション案（ROOMの「コレクション」でまとめると回遊が増える）
-
-- **クリスマスで買うもの**: レビュー10000件突破 4.55 日本企業 / リング ステンレス 指輪 レディース / 9:59まで】ペアネックレス お揃い 大人 / 【定期販売】パリトロ＆生チョコガトー切れはし
-- **子育て世帯のママ・パパのリピート候補**: レビュー10000件突破 4.55 日本企業 / リング ステンレス 指輪 レディース / 9:59まで】ペアネックレス お揃い 大人 / 【定期販売】パリトロ＆生チョコガトー切れはし
+- **20代女性のリピート候補**: オフィスコム デスクワゴン ワゴン / 特価セット 次亜塩素酸水 / 木製 ウッド ブラインド オーダーメイド / ニット トップス レディース コクーン
 
