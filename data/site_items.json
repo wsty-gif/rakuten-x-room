@@ -19886,6 +19886,13 @@
     "theme": "今売れている物 × 30代男性（健康・効率化・家電）",
     "persona": "30s_man",
     "event_type": "baseline"
+   },
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
    }
   ],
   "item_code": "maxshare:10061566",
@@ -19895,18 +19902,18 @@
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00prbao.72d3y0ce.g00prbao.72d3z208/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaxshare%2Fa20801%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/1st2/a20801.jpg?_ex=600x600",
   "shop_name": "マックスシェアー　maxshare",
-  "review_count": 1221,
+  "review_count": 1587,
   "review_average": 4.48,
   "affiliate_rate": 4.0,
   "point_rate": 1,
   "catchcopy": "【選べる枕付き】電動ポンプ内蔵！エアーマットのようなコンパクト収納と、ウレタンマット並みの寝心地を両立。選べる接触冷感リバーシブルでオールシーズン快適な極厚10cmキャンプマット",
   "genre_id": "501931",
-  "score": 16.52,
-  "last_seen": "2026-11-06T07:01:30",
+  "score": 16.49,
+  "last_seen": "2026-12-16T07:01:18",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/1st2/a20801.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/rn/a20801-awd.jpg?_ex=600x600",
-   "https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/2nd/01.jpg?_ex=600x600"
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/maxshare/cabinet/master/3rd14/a20801_01.jpg?_ex=600x600"
   ],
   "caption": "お問合せはこちら ※[店舗管理用 URL]a20801※[品番] a22694 a22696 a22695 a22697 a20801 a20805 a20803 a20806 a22114 a22360 a22359 a22361 a20802 a20804 a22349 a22355 a22352 a22357 a22350 a22356 a22353 a22358 a22351 a22354 設営・撤収ラクラク 付属の電動ポンプで素早く膨らませることが可能。空気の注入も排出も簡単で、設営や撤収の手間を軽減します。 R値8の高断熱仕様で寒い季節も安心 熱の伝わりにくさを示す断熱性能値「R値」は8。地面からの冷気を伝えにくく、春秋キャンプはもちろん、寒い季節の車中泊やアウトドアでも快適に休めます。 選べる接触冷感リバーシブル仕様 通常モデルに加え、接触冷感生地を採用したリバーシブルモデルもラインナップ。進化した5層構造で高い断熱性能を実現！暑い季節はひんやり快適に、裏返せば通常生地として使えるためオールシーズン活躍します。 Q-MAX0.4の高い接触冷感性能 リバーシブルモデルは、肌に触れた瞬間のひんやり感を示すQ-MAX値0.403を実現。一般的に0.2以上で冷たく感じるとされる中、高い接触冷感性能で真夏のキャンプや車中泊を快適にサポートします。 エアーマット並みの収納性とウレタンマット並みの寝心地を両立 コンパクトに収納できるエアーマットのような携帯性と、高密度ウレタンによる快適な寝心地を両立。キャンプや車中泊でもゆったりと休めます。 極厚10cmで地面の凹凸や底付きを軽減 厚さ約10cmの高密度ウレタンフォームを採用。地面の凹凸を感じにくく、底付き感を抑えながら快適な睡眠をサポートします。 セミシングル、シングル・セミダブル・ダブルの3サイズ展開 ソロキャンプからフ"
  },
@@ -47246,23 +47253,30 @@
     "theme": "ブラックフライデー（開催中） × 40代男性（家族・晩酌・車）",
     "persona": "40s_man",
     "event_type": "sale"
+   },
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
    }
   ],
   "item_code": "cloud-nine:10000108",
-  "name": "【即納】高評価★4.57 ＼楽天ランキング1位＆6冠受賞／正規品／ プリンター エプソン プリンター 複合機 コピー機 WiFi接続 簡単設定 セットアップ用純正インク付属 プリント 印刷 コピー スキャン スマホ対応 プリンター 家庭用 コピー機 コンパクト プリンタ EW056A",
+  "name": "＼12/15がお得！ポイント最大19.5倍／即納【高評価★4.57！楽天1位＆6冠受賞】 プリンター エプソン プリンター 複合機 コピー機 WiFi接続 簡単設定 セットアップ用純正インク付属 プリント 印刷 コピー スキャン スマホ対応 プリンター 家庭用 コピー機 プリンタ EW056A",
   "price": 12800,
   "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tvyoo.72d3y4c0.g00tvyoo.72d3z4a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcloud-nine%2F2593-000162%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcloud-nine%2Fi%2F10000108%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tvyoo.72d3y4c0.g00tvyoo.72d3z4a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcloud-nine%2F2593-000162%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/cloud-nine/cabinet/13851896/imgrc0119448238.jpg?_ex=600x600",
   "shop_name": "CLOUD NINE",
-  "review_count": 3792,
+  "review_count": 3806,
   "review_average": 4.57,
   "affiliate_rate": 2.0,
   "point_rate": 1,
   "catchcopy": "無線LAN(Wi-Fi)接続に対応したコンパクトプリンター この1台でプリント、コピー、スキャンが可能です。 さらにスマホからプリントもできます。",
   "genre_id": "110093",
-  "score": 14.83,
-  "last_seen": "2026-11-27T20:16:05",
+  "score": 14.73,
+  "last_seen": "2026-12-16T07:01:18",
   "image_urls": [
    "https://thumbnail.image.rakuten.co.jp/@0_mall/cloud-nine/cabinet/13851896/imgrc0119448238.jpg?_ex=600x600",
    "https://thumbnail.image.rakuten.co.jp/@0_mall/cloud-nine/cabinet/09935082/ew056-ranking1-yoko1.jpg?_ex=600x600",
@@ -65815,5 +65829,337 @@
    "https://thumbnail.image.rakuten.co.jp/@0_mall/kiitos-seikatsuzakka/cabinet/10693211/10712265/compass1752737411.jpg?_ex=600x600"
   ],
   "caption": "商品情報高品質のLEDチップで長寿命＆電気代も節約！高品質なLEDチップを採用し、ライトが点灯しているとき、点滅せず均一な照明の効果を達成します。LEDチップだから長寿命、約40000時間！消費電力は白熱灯より約半分！お部屋全体を美しく照らす同時に、電気代も抑えられます！一度設定して、約10年交換不要。演色性が高い演色性が高いほどのシーリングライト、自然光に近いとされているので、文字がはっきりと見やすく、花の色や料理の色や人の肌色美しく自然に見えます。廊下、和室、寝室、洗面所、居間、書斎、トイレ、天井照明、キッチン照明が最適です。虫が寄り付けにくいLED光源は虫を寄せ付きにくい波長なので、シーリングライト本体内を掃除する必要がないので、ずっと清潔で明るさを保ちます。工事不要で取付簡単工事不要、女性でも簡単的に取付できます。ご注意※お客様のご覧になっているモニター等により多少色が異なる場合がございます。※サイズの測り方はスタッフ間で統一しておりますが、若干の誤差(約2～3cm前後)が生じる場合がございます。※メーカーの都合により、細部のデザイン・素材等が予告なく変更される場合がございます。※メーカーの製造により、細かい傷や擦れなどがある場合がございます。※注文段階では、[送料]、[金額変更等]が正しく計算されない場合がございます。後ほど当店よりお送りするメールにてご確認ください。あらかじめご了承ください。※大型商品のため、品質不良以外の場合は、返品返金はご対応しかねますので、予めご了承ください。こんな場所にお使いいただけますインテリア インテリア照明 リビング 居間 キッチン 台所 ダイニング 食卓 カウンター カウンターキッチン 廊下 トイレ 洗面所 玄関 内玄関 エントランス ウォークインクローゼット クローセット 吹き抜け 子供部屋 書斎 デスク 階段 寝室 ベッドルー"
+ },
+ "dabada:10000777": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "dabada:10000777",
+  "name": "DABADA（ダバダ） トランポリン 102cm 耐荷重150kg 全26色 カバー 補助手すり フロアマット ギフトラッピング 子供用 室内用 大型 家庭用 折りたたみ 静音 男の子 女の子 大人用 トランポリンマット",
+  "price": 5380,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rehxo.72d3y968.g00rehxo.72d3z2c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdabada%2Ftrampoline%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdabada%2Fi%2F10000777%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rehxo.72d3y968.g00rehxo.72d3z2c3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdabada%2Ftrampoline%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/dabada/cabinet/trampoline/12860123/tp-set_tmb1.jpg?_ex=600x600",
+  "shop_name": "DABADAストア　楽天市場店",
+  "review_count": 6200,
+  "review_average": 4.41,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "ランキング1位4冠獲得＆テレビで紹介！しっかり跳ねるバネ式トランポリン。子供の室内遊びから大人の自宅トレーニングまで、家族で楽しめます。",
+  "genre_id": "213416",
+  "score": 17.57,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/dabada/cabinet/trampoline/12860123/tp-set_tmb1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/dabada/cabinet/trampoline/12860123/tp-set_0r.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/dabada/cabinet/trampoline/12860123/tp-set_tmb0.jpg?_ex=600x600"
+  ],
+  "caption": "【「しっかり跳ねたい」に応える、バネ式】 ふんわりとした跳ね心地よりも、思い切りジャンプする感覚を楽しみたい方へ。 DABADA（ダバダ）のトランポリンは、バネならではの弾みを活かした本格バネ式です。 子どもの室内遊びから大人のエクササイズ、フィットネス、体幹トレーニング、ワークアウトまで、跳ぶ楽しさをしっかり味わえます。 【累計29万台突破！】 ランキング1位4冠獲得、テレビでも紹介されたDABADAの定番トランポリン。 豊富なカラーと選べるセット内容で、多くのお客様に選ばれています。 子どもの誕生日プレゼント、入園・入学・進級のお祝いにはもちろん、大人の自宅トレーニング用にもおすすめです。 【「跳ぶ」楽しさが違う。DABADAが選ばれる4つの理由】 1．バネならではの、しっかりした跳ね心地 バネ式ならではの弾みを活かし、跳ぶたびに気分も弾む楽しいジャンプ時間をお届けします。 遊びの時間にも、思い立ったときに体を動かしたいときにも活躍します。 2．親子で楽しめる、ゆとりのあるサイズ 本体サイズは約直径102cm、耐荷重は150kg。 お子さまだけでなく、大人も使いやすい家庭用トランポリンです。 3．使わないときは、折りたたんでコンパクトに 使用後は折りたたんで収納できます。 室内に置きやすく、使いたいときに広げてすぐ楽しめます。 4．交換パーツで、長く使いやすい 消耗品を別途販売しているので、ご購入後も消耗品の交換により長期的にメンテナンスしてご利用いただけます。 ご購入はこちらから 【選べる全26色】 無地・星柄・花柄を含む全26色をご用意しました。 お部屋の雰囲気やお好みに合わせて、子供用にも大人用にも選びやすいカラー展開です。 【本体仕様】 ■トランポリン本体 サイズ：約 直径102×高さ22cm 重量：約 6.7kg 耐荷重：150kg 付属品：脚6本、カバー 【",
+  "posted_text": "#PR セール中にまとめ買いしてる人が多いやつ\nDABADA トランポリン 102cm\n★4.41・レビュー6,200件・楽天ランキング1位\n5,380円\n#楽天購入品\n▶ROOMはプロフから",
+  "posted_at": "2026-12-16T07:01:18"
+ },
+ "h2brothers:10002114": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "h2brothers:10002114",
+  "name": "【15日はP最大10倍&1,000円OFFcp！】【★楽天週間1位】ルームランナー ランニングマシン ウォーキングマシン ランニングマシーン 12km 家庭用 静音 傾斜 室内 折り畳み コンパクト ランニング 電動",
+  "price": 15980,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sk3qo.72d3y911.g00sk3qo.72d3z59b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh2brothers%2Froomrunner02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fh2brothers%2Fi%2F10002114%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sk3qo.72d3y911.g00sk3qo.72d3z59b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fh2brothers%2Froomrunner02%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/fitness/roomrunner02_0_5s.jpg?_ex=600x600",
+  "shop_name": "ONE STEP",
+  "review_count": 374,
+  "review_average": 4.36,
+  "affiliate_rate": 4.0,
+  "point_rate": 7,
+  "catchcopy": "お家でいつでもウォーキング＆ジョギング、ルームランナーがあれば、いつでも運動、傾斜調整可能、最大時速12kmまで上げられるコンパクト型ルームランナー！",
+  "genre_id": "205052",
+  "score": 16.09,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/fitness/roomrunner02_0_5s.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/rank/2026_kamihanki2.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/h2brothers/cabinet/fitness/roomrunner02_24.jpg?_ex=600x600"
+  ],
+  "caption": "ジムでお馴染みの運動器具をご家庭で！おうちフィットネスでも本格的に運動できる、コスパ抜群のルームランナー！薄型設計で部屋のスペースを圧迫しない！速度や傾斜も変えられるので、運動不足を解消したい方、ダイエットや筋トレに励みたい方も、自宅で手軽に理想の運動が行えます！ 【3Wayで運動できる！】 ウォーキング、ランニングのほか、テレワーク中のながら運動も可能！ 時速1km～12kmまで(ハンドル無しモデルは時速1km～8kmまで)、 ディスプレイ・リモコンで速度を調節できます。 【負荷を付けて運動できる】 4段階で傾斜を付ける事ができます。平地での軽いウォーキングから坂道ダッシュまで、運動で掛けたい負荷も自在に調節可能です。 【スマホ用トレー付き】 運動しながらリラックスする、タイパ抜群のフィットネスを叶えます。 アニメ・ドラマ・動画を楽しむほか、世界のジョギングルートやマラソン大会の映像を見ながら運動すると、モチベーションアップに繋がります。 ※こちらの機能は「ハンドル無し」モデルに対応しておりません。 【移動・収納力抜群】 厚さ12cmの薄型設計。家具やベッドの隙間に収納する事も出来ます。 【もしもの時に役立つ】 足の踏み外しや無理な運動による万一の事故を防ぐ安全キー付き。 付属のクリップを衣類に取り付けて運動することで、もしもの事態が起きても機械が自動で停止します。 ※こちらの機能は「ハンドル無し」モデルに対応しておりません。 ※速度がゆるやかなウォーキングモードは、安全キー無しでも稼働します。 【製品詳細】 ●ハンドルありモデル 重量：約19kg 耐荷重：140kg サイズ(組立時)：1079mm×550mm×1083mm サイズ(折畳時)：1146mm×550mm×120mm サイズ(梱包時)：1190mm×590mm×130mm ランニングエリア：385mm×930"
+ },
+ "beehive-online:10000000": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "beehive-online:10000000",
+  "name": "エスボード 小学生 子供 女の子 低学年 光るタイヤ 耐荷重80kg スケボー ジェイボード スケートボード ブレードボード Jボード Sボード ブレイブボード 初心者 大人 バランストレーニング 外遊び クリスマスプレゼント",
+  "price": 5299,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00trw9o.72d3y975.g00trw9o.72d3zb83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeehive-online%2Fcompass1596596350%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeehive-online%2Fi%2F10000000%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00trw9o.72d3y975.g00trw9o.72d3zb83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeehive-online%2Fcompass1596596350%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/beehive-online/cabinet/essboard-top.jpg?_ex=600x600",
+  "shop_name": "Beehive　ベビー・キッズ・ペット",
+  "review_count": 943,
+  "review_average": 4.41,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "走るとタイヤが光る！外遊びがもっと楽しくなるエスボード。第三者機関試験済み、耐荷重80kg。",
+  "genre_id": "205045",
+  "score": 15.64,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/beehive-online/cabinet/essboard-top.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/beehive-online/cabinet/compass1690178221.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/beehive-online/cabinet/essboard-03.jpg?_ex=600x600"
+  ],
+  "caption": "ご注文前に必ずご確認ください 年末の配送について 12月23日・24日のお届けはお約束できません ご使用日まで余裕をもってご注文ください。 ■ 5日以上先の配達日指定 年末は出荷が集中するため、ご注文日から5日以上先の配達日指定はお控えください。ご指定いただいた場合も、ご希望日までの取り置きはせず、出荷準備が整い次第、最短で発送いたします。 ■ 時間指定・日曜・祝日のお届け 時間指定、日曜・祝日の配達指定には別途料金がかかります。「指定なし」を選択していても、備考欄に希望の時間帯をご記入いただいた場合は、時間指定として追加料金をご請求いたします。 ■ 配送の遅れについて 年末の荷物量の増加や悪天候などにより、ご指定の日時に届かない場合があります。特に12月23日・24日は、日時指定をいただいても到着をお約束できません。プレゼントなどにご利用の場合は、お早めにご注文ください。 ご注文をもって、上記の配送条件にご了承いただいたものといたします。 ◆ CHRISTMAS GIFT ◆ エスボード専用 クリスマスラッピング ラッピング袋のご購入はこちら ▶ 別売・lap001 ラッピング袋は、エスボードのご注文本数分のみご注文いただけます。 輸送中の衝撃で袋が破れるのを防ぐため、ラッピング袋はボードに同梱してお届けします。 商品到着後に、お客様ご自身でラッピングをお願いいたします。 商品情報サイズ日本国内第三機関による耐荷重試験80kgクリア！（小さいサイズにて実験済み）※路面状況や使用環境により異なるため、保証するものではございません。商品重量＜87cm＞約2.26kg＜76.5cm＞約1.78kg生産ロットにより多少の個体差ある場合がございます。生産国中国注意事項1※こちらはエスボードとなります。必ず商品の特性をご理解の上お買い求めください。特性を理解せずに、誤解して商品不良と"
+ },
+ "sukizuki:10002199": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "sukizuki:10002199",
+  "name": "【ギフトボックス無料】バランスドーム バランスボール 半円型 半球 トランポリン 60cm 子ども 体力 発散 室内遊び 体幹トレーニング 大人 おもちゃ プレゼント 贈り物 ギフト 誕生日 子供用 おうち時間 キッズ 入園 入学 幼稚園 自宅 半円 ドーム 知育 遊具",
+  "price": 5480,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tw7co.72d3y5dd.g00tw7co.72d3zd11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsukizuki%2Fwsy-kids-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsukizuki%2Fi%2F10002199%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tw7co.72d3y5dd.g00tw7co.72d3zd11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsukizuki%2Fwsy-kids-001%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sukizuki/cabinet/13041995/k01-mp-1.jpg?_ex=600x600",
+  "shop_name": "SUKIZUKI",
+  "review_count": 465,
+  "review_average": 4.52,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "【新色ブラウン＆ホワイト】特別な瞬間まで贈りたい 翌日配送 急ぎのプレゼント 日本語取扱説明書付 入学 入園 プレゼントに最適 空気入れ付 女の子 男の子 小学生 エクササイズ SUKIZUKI",
+  "genre_id": "204697",
+  "score": 15.61,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sukizuki/cabinet/13041995/k01-mp-1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sukizuki/cabinet/13041995/k01-sp01.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/sukizuki/cabinet/13041995/k01-sp02.jpg?_ex=600x600"
+  ],
+  "caption": "&#127769; おうちで楽しくエネルギー発散！半球型バランスボール &#127769; 商品名 半球型バランスボール カラー ブルー／ピンク／グレー/パープル/ライトパープル/ライトピンク サイズ 直径約46cm/60cm（多少の誤差あり） 素材 PVC&PP（耐荷重約150kg） 付属品 空気入れ・チューブ・日本語取扱説明書 ご注意 ※ 製造工場の都合により、製造時期の違いによって色味に若干の差が生じる場合がございます。複数ご購入を検討されているお客様には、できる限りまとめてご注文いただくことをおすすめいたします。 ※ お客様のご覧になっているモニター等により多少色が異なる場合がございます。 ※ 素材特性上、実際の製品のサイズが表記数字と誤差がある場合もございます。予めご了承の程よろしくお願いします。※ お選びいただくサイズやカラーにより、底面のデザインが異なる場合がございます。あらかじめご了承ください。 &#127769; おうちで楽しくエネルギー発散！子ども用半球型バランスボール &#127769; 「外で遊べない日でも元気が有り余って寝てくれない…」そんなお悩みをお持ちのママ・パパにぴったりです。 このバランスボールがあれば、おうちの中で思いきり体を動かしてエネルギーを発散できます。遊びながら自然に疲れて、夜はぐっすり眠れるんです。“夜の寝かしつけストレス”をぐっと減らしてくれます。 &#128250; 【テレビを見ながらでもOK！おうちで気軽に運動】 子どもの大好きなテレビタイムも、ただ座って見るだけじゃもったいないです。 バランスボールに乗ってポンポン弾んだり、足踏みしたり、バランスを取ったりします。 テレビを見ながら全身を動かせる“ながら運動”で、楽しみながら体を動かします。 &#127769; 【エネルギーを発散して、夜はぐっすり！】 日中しっかり体を動"
+ },
+ "tential:10000338": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "tential:10000338",
+  "name": "＼12/16 23:59までポイント10倍／【TENTIAL 公式】 BAKUNE ベロア リカバリーウェア 疲労回復 パジャマ ユニセックス 男性 女性メンズ レディース 上下セット 長袖 TENTIAL テンシャル バクネ ベロアパジャマ 秋冬 ルームウェア 健康 クリスマス プレゼント ギフト",
+  "price": 16940,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00thbmo.72d3y6c5.g00thbmo.72d3zcdb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftential%2Fbakune-velor_25fw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftential%2Fi%2F10000338%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00thbmo.72d3y6c5.g00thbmo.72d3zcdb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftential%2Fbakune-velor_25fw%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/2603marathon/14341580/bakune-velor_25fw.jpg?_ex=600x600",
+  "shop_name": "TENTIAL",
+  "review_count": 774,
+  "review_average": 4.72,
+  "affiliate_rate": 4.0,
+  "point_rate": 10,
+  "catchcopy": "限定ラッピング無料\"BAKUNE ギフト”パジャマで、疲労回復。リカバリーウェア BAKUNE 一般医療機器 パジャマ 血行促進 疲労回復 ギフト 「24時間コンディショニング」をささえる TENTIAL",
+  "genre_id": "510900",
+  "score": 15.49,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/2603marathon/14341580/bakune-velor_25fw.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/13128541/13128547/img-bakunetotal400.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/14308682/imgrc0150647697.jpg?_ex=600x600"
+  ],
+  "caption": "メーカー名 株式会社TENTIAL サイズ XS S M L XL 2XL 素材 ポリエステル94% ポリウレタン6% 商品説明 1.一般名称：家庭用遠赤外線血行促進用衣 2.販売名：BAKUNE ベロア 3.商品区分：医療機器 4.医療機器製造販売届出番号：13B2X10608000009 5.生産国：カンボジア、中国 ※生産時期によって異なります 6.製造販売業者及び製造業者の氏名又は名称等： 　株式会社TENTIAL 　〒141-0001 　東京都品川区北品川六丁目7番29号521号室 　電話番号：03-6455-2921 7.効果・効能 【使用目的又は効果】遠赤外線の血行促進作用により疲労や筋肉のこり等の症状を改善する。 【血行促進作用効果】 ● 疲労軽減 ● 筋肉のコリ等の改善 ● 疲労回復 8.性能 身体から発する遠赤外線を輻射する素材SELFLAME?を使用。それによる血行促進作用効果。 9.禁忌・禁止事項、重要な安全性情報 ・湿疹、かぶれ、傷口等、皮膚に異常がある人は使用しないで下さい。 ・異常（かゆみ、蕁麻疹などのアレルギー、かぶれなど）を感じたら、ご使用を中止して下さい。 10.保管方法 ・直射日光、水濡れ、高温、多湿な環境を避けて保管して下さい。 ・しばらく使用しない時は一度干してから、湿気のない場所で保管して下さい。 【使用上の注意】 ●非常にデリケートな素材の為、お取り扱いにはご注意ください ●裏面が引っ掛かりやすくなってます、着脱時の引っ掛かりにはご注意ください ●洗濯機をご利用の際は、必ずネットに入れてください（手洗い/ソフト/おしゃれ着コース 推奨） ●漂白剤は使用できません ●脱水後は放置せず、直ちに形を整えて陰干ししてください ●素材の特性上着用、濃色品は他の物に色移りする恐れが有りますので、他の物と分けて洗ってください ●湿った状態や、"
+ },
+ "buono-buono:10001877": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "buono-buono:10001877",
+  "name": "＼10万ポイントが抽選で当たる！／ 北海道グルメ福袋2027.福袋 2027.豪華景品 お楽しみ お正月 食品 選べる3コース 訳あり 食品福袋 グルメ福袋 お菓子 おつまみ 珍味 海鮮 蟹 惣菜 スイーツ 詰め合わせ お取り寄せ 雑穀米 冷凍 食品 新春 懸賞福袋 ぼーの【M】",
+  "price": 2027,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.72d3y8f5.g00r39vo.72d3z2ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r39vo.72d3y8f5.g00r39vo.72d3z2ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2Fbuono-huku%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbuono-buono%2Fi%2F10001877%2F&rafcid=wsc_i_is_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=600x600",
+  "shop_name": "北海道産直グルメ ぼーの",
+  "review_count": 21003,
+  "review_average": 4.38,
+  "affiliate_rate": 4.0,
+  "point_rate": 10,
+  "catchcopy": "最大10万ポイントが抽選で当たる！楽天ポイント総額100万ポイント！さらに旅行・国産和牛・3大蟹・美容家電・家庭用サウナ・防災グッツなど豪華景品も盛りだくさん！",
+  "genre_id": "566615",
+  "score": 15.22,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/hukubukuro-new/2027/2027huku_lp01.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/hukubukuro-new/2027/2027huku_lp02.jpg?_ex=600x600"
+  ],
+  "caption": ""
+ },
+ "whitebang:10127764": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "whitebang:10127764",
+  "name": "4年使える！3WAYキックバイク 送料無料 1年保証 キッズバイク 子供用自転車 12インチ 2歳半 3歳 4歳 5歳 ランバイク 男の子 女の子 ブレーキ付き ペダル 補助輪 補助輪付き ランニングバイク 子ども用 自転車 クリスマスプレゼント 誕生日 孫 ギフト",
+  "price": 16980,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sm3fo.72d3y37f.g00sm3fo.72d3z10e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhitebang%2Ftans4573576677663%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhitebang%2Fi%2F10127764%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sm3fo.72d3y37f.g00sm3fo.72d3z10e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhitebang%2Ftans4573576677663%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/tan/tank/tans4573576677663_a.jpg?_ex=600x600",
+  "shop_name": "ケース・フィルムのWhiteBang",
+  "review_count": 3484,
+  "review_average": 4.4,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "3歳 男の子 プレゼント キックバイク 2歳半4歳 5歳 女の子 12インチ ランバイク へんしんバイク ペダル 補助輪 取り外し可能 3Way 自転車 子供用 ランニングバイク ストライダー",
+  "genre_id": "402018",
+  "score": 14.86,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/tan/tank/tans4573576677663_a.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/biiino/award/tans4567e45fa64a.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/newkidsbike/tans4573576677663_01.jpg?_ex=600x600"
+  ],
+  "caption": "【商品説明】 お子様の成長が進むにつれて、そろそろ自転車の練習をさせてあげたいなと思いますよね。 沢山商品がある中で、結局「キックバイクと補助輪付自転車どっちがいいの？」 というお悩みにぶつかります。 幼少期にキックバイクに乗り親しむことで、基本的な二輪車の乗り方を覚えられ、またバランス感覚を身に着けることもできます。 しかし、ペダルが付いていないので「ペダルを漕いで前に進む」という練習ができません。 補助輪付自転車は、ペダルを漕ぐことができ、体幹を鍛えることができます。 自転車に乗れるようになるには、キックバイクと補助輪付き自転車の両方に乗ることが最適なのです。 3WAYキッズバイクのここが凄い！ 1.自転車への移行がスムーズに。\"いいとこどり\"の3WAYキッズバイク キックバイク ↓ ペダル・補助輪を取り付けて補助輪付き自転車 ↓ 補助輪を外して自転車へ お子様の成長に合わせて3段階の変形ができます。 慣れた車体で自転車の練習ができ、また長く使うことができます。 2.安心安全のブレーキ付き 乗り始めは必要性が感じられないブレーキですが、乗り慣れてくるとスピードを出して走り出し、下り坂を駆け下りたり、人にぶつかったり、危険な場面に遭遇することも考えられます。 そういった場面でブレーキを使うことができるよう後輪ブレーキを搭載。 早い段階からブレーキをかける練習もできるので、キックバイクから自転車への移行もスムーズになります。 3.キックスタンド付き 乗らない時に自立させることができるキックスタンドを装備。 日常的に地面に倒しておくと、車体に傷や凹みが増えていくので、スタンド付きがおすすめです。 【商品特徴】 ■3WAYモードチェンジ 成長に合わせてモードチェンジが可能。 STEP1：キックバイク ペダルなしでバランス感覚を身に着けよう！ STEP2：補助輪付き自転車 ペダル"
+ },
+ "omatomeya:10002317": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "omatomeya:10002317",
+  "name": "【レビュー特典】【楽天1位常連】ラベルプリンター Phomemo P12proラベルライター テプラ スマホ 12mm幅ラベルメーカー 熱転写・感熱両用 家庭用 小型 透明シールメーカー 軽量 ミニプリンター モバイルプリンター 持ち運び Bluetooth 食品日付 クリスマスプレゼント 誕生日",
+  "price": 3950,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tzoso.72d3y368.g00tzoso.72d3z607/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomatomeya%2Fp12pro-free%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fomatomeya%2Fi%2F10002317%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tzoso.72d3y368.g00tzoso.72d3z607/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomatomeya%2Fp12pro-free%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/omatomeya/cabinet/p/lm/p12pro-free.jpg?_ex=600x600",
+  "shop_name": "おまとめ屋 Phomemo楽天市場店",
+  "review_count": 1905,
+  "review_average": 4.71,
+  "affiliate_rate": 2.0,
+  "point_rate": 1,
+  "catchcopy": "入学・入園準備はこちら！プレゼント 平日土曜配送 ★ 安心保証 ★ レビュー投稿 特典付★インボイス適格請求書 領収書 納品書 見積書 請求書など書類発行対応",
+  "genre_id": "408751",
+  "score": 14.8,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/omatomeya/cabinet/p/lm/p12pro-free.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/omatomeya/cabinet/p/lm/p12_1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/omatomeya/cabinet/p/lm/p12_2.jpg?_ex=600x600"
+  ],
+  "caption": "Phomemo（フォメモ）「P12PRO」スマホ対応 テプラ モバイルプリンター 【安心安全】技術基準適合証明を取得済みでございます。 【サービス】1年間の保証期間を提供し、最短翌日配達も可能です。また、明細書や領収書の発行にも対応しております。 【超簡単】サポート動画もご用意しておりますので、初心者様でも簡単にご利用いただけます。 ■ 小型が持ち運び Phomemo P12PRO モバイルプリンターは手のひらサイズで、どこにでも簡単に持ち運びいただけます。置き場所を気にせず、感熱テープや熱転写テープを作ることができます。インクやトナーは不要ですので、環境保護と節約を実現することができます。 ■ 携帯プリンター Google PlayまたはApp Storeからアプリ「PRINT MASTER」をダウンロードしてください。Android 4.0またはiOS 8.0以上に対応しております。アプリ内のBluetoothポータルを通じてプリンター本体と接続し、スマートフォンでテキストを編集後、ワンクリックで印刷が可能です。ワイヤレス設計ですので、最大10メートルの範囲内で印刷が可能です。 ■ アプリ[Print Master] 無料でご利用いただけるアプリ「Print Master」は、時間テンプレート、アイコン、フレーム、バーコード、QRコードなど、多彩な機能を搭載しております。縦書きテキスト印刷、一括印刷、Excelシート印刷にも対応しております。 ■ 実用性が抜群 Phomemo P12PROは、収納ラベル、アイテム識別、名前識別など、幅広い用途にご利用いただけます。12mmのテープに対応しているため、学生様、主婦様、OL様、店員様など、さまざまな方々にご愛用いただけるスマートフォンプリンターとして、楽天市場に登場しました。 ※12mm 白地黒文字の試用テープ（長さ4m、1"
+ },
+ "oc-style:10004671": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "oc-style:10004671",
+  "name": "エントリーP10倍 スノーボードウェア スキーウェア 上下セット レディース パンツ ジャケット ボード ウェア スノボ ウェア スノボー ウェア スノー ウェア ウエア おしゃれ かわいい 上 下 スノーボード スキー 保温 中綿 撥水 防寒 着 ISET-43PJB 【LDY】",
+  "price": 5800,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8nvo.72d3yeda.g00q8nvo.72d3z21e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foc-style%2F132010006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foc-style%2Fi%2F10004671%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8nvo.72d3yeda.g00q8nvo.72d3z21e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foc-style%2F132010006%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oc-style/cabinet/26snow/thumcarou/132010006_p10.jpg?_ex=600x600",
+  "shop_name": "スポーツ＆スノーボードのOCSTYLE",
+  "review_count": 2937,
+  "review_average": 4.39,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "中綿入りで温かい 防風 トレンド 流行 の ルーズ オーバーサイズ ゆったり アウトドア マウンテン スタイル 大きめ 大きいサイズ 上下セット セットアップ PONTAPES/ポンタぺス",
+  "genre_id": "501845",
+  "score": 14.72,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/oc-style/cabinet/26snow/thumcarou/132010006_p10.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/oc-style/cabinet/26snow/thumcarou/132010006_1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/oc-style/cabinet/26snow/thumcarou/132010006_2.jpg?_ex=600x600"
+  ],
+  "caption": "ページトップ カラー 機能 サイズ表 特集ページ【　類似シルエットアイテムを見る　】 製品の主な特長 2026-2027モデル PONTAPES/ポンタぺス ユニセックス スノーボードウェア 上下セット ISET-43PJB マウンテンジャケット(POJ-383)+ジョガーパンツ(POP-430) ■肩と袖の切り替えや胸元の止水ポケット等アウトドアのエッセンスを散りばめられたデザイン！ シンプルながらもトレンド感のあるウェアです。上下ともルーズスタイルのセットですが、 ゆる過ぎずでも遊び心あるルーズな雰囲気も楽しめて、トレンドのルーズスタイルを 大人っぽく取り入れたい方にもお勧めです。もちろん大きめサイズを選んで よりオーバーサイズの着こなしも楽しめます。 ■シルエット ジャケット：ルーズ　パンツ：ルーズ ■スノーウェア販売実績20年突破！ 選ばれる理由は徹底した『3つのこだわり』 デザインのこだわり：ライダーの声と共に創る物づくり 品質へのこだわり：高品質を支えるパートナーシップ 素材へのこだわり：耐水性・透湿性・撥水性に優れた透湿防水素材 ■使いやすさを追求した機能性 ・驚異の耐水・撥水力！高い耐水性能で雨雪などの水の侵入を防ぐ ・便利なパスケースとインナーポケット付き ・雪の侵入を防ぐハンドゲーター、パウダーガード、ブーツゲーター付き ・中綿入りで防寒バッチリ ■カラー ブルー,青,ブラック,黒,ベージュ,アーミー,グリーン,モカローズ,オフホワイト,白,チャコール,カーキ ■サイズ（ユニセックス ルーズシルエット） XS, S, M, L, XL, XXL 【サイズ表記について】 本商品はユニセックス仕様のため、サイズ表記は以下の通りとなります。 ご購入の際は、ご希望のサイズをご確認のうえお選びください。 ・XS（レディース S相当） ・S（レディース M相当） ・"
+ },
+ "cyclemall:10053089": {
+  "first_seen": "2026-12-16T07:01:18",
+  "themes": [
+   {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "theme": "楽天大感謝祭（3日後） × 30代男性（健康・効率化・家電）",
+    "persona": "30s_man",
+    "event_type": "sale"
+   }
+  ],
+  "item_code": "cyclemall:10053089",
+  "name": "12/24まで900円OFFクーポンあり 12/15最大1500円OFFクーポンあり【送料無料】あさひ フューチャーG 子供用 -L 14インチ 16インチ 18インチ 20インチ 一輪車",
+  "price": 7700,
+  "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qmwxo.72d3y8af.g00qmwxo.72d3z9b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcyclemall%2F40137%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcyclemall%2Fi%2F10053089%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qmwxo.72d3y8af.g00qmwxo.72d3z9b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcyclemall%2F40137%2F&rafcid=wsc_i_ra_f52cf5c4-0f13-45a0-abfd-622fb73cc6d2",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/cyclemall/cabinet/401/40137_1.jpg?_ex=600x600",
+  "shop_name": "サイクルベースあさひ楽天市場店",
+  "review_count": 168,
+  "review_average": 4.51,
+  "affiliate_rate": 4.0,
+  "point_rate": 1,
+  "catchcopy": "あさひのお店で受取りなら自転車送料無料",
+  "genre_id": "501352",
+  "score": 14.72,
+  "last_seen": "2026-12-16T07:01:18",
+  "image_urls": [
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/cyclemall/cabinet/401/40137_1.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/cyclemall/cabinet/401/40137_13.jpg?_ex=600x600",
+   "https://thumbnail.image.rakuten.co.jp/@0_mall/cyclemall/cabinet/401/40137_14.jpg?_ex=600x600"
+  ],
+  "caption": "育ち盛りのお子様も長く乗れる一輪車「一輪車フューチャー」は育ち盛りのお子様でも長く乗って頂けるようシートポストを延長した特別設計の一輪車です。お子様の成長に合わせて最適な乗車姿勢を保て安心して一輪車を楽しめます。サドルの前部分に取っ手がついているので乗り降りの時に掴んでバランスがとりやすく、転倒の時にはガードの役割にもなります。ラッピング袋付きなのでプレゼントの際にぜひお使いください。※店頭でのご購入は、原則外箱なしのお渡しになります。■ラインナップは14インチ 16インチ 18インチ 20インチをご用意！！■サドルを下げた状態での調整時にレバーがサドルに接触しにくいフレーム設計。■長く遊んで頂けるようにシートポストを4cm延長。■ラッピング袋付属。適正身長目安14型：105cm〜16型：115cm〜18型：125cm〜20型：140cm〜重量14型：3.9kg16型：4.2kg18型：4.5kg20型：4.8kgサドル中心部からの地上高(cm)14型：650mm16型：700cm〜18型：800cm〜20型：850cm〜バルブ種類英式掲載している商品の在庫については、実際の在庫情報と連動しておりません。ご注文後に仕入先・弊社倉庫に在庫を確認・確保した後、在庫状況・合計金額をメールにてお知らせいたします。選択できないサイズ・カラーは、取扱終了もしくは生産終了です。製品の仕様・価格等につきましては、予告無く変更することがあります。製品の色につきましては、実際とは違って見える場合があります。掲載している重量につきましてはカタログスペックの為、実際の商品とは異なる場合があります。特に軽量モデルに関しては個体差が多く見受けられます。おすすめ商品あさひ あさひオリジナル 一輪車用スタンド 一輪車 スタンド ディスプレイスタンド メンテナンススタンドあさひ キッズプロテクター 3点セッ"
  }
 }
